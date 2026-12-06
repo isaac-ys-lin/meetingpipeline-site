@@ -5,7 +5,8 @@
 - Gemini API Key 教學：`/gemini-api-key/`
 - 模型與成本說明：`/models/`
 - 裝置端講者分析與授權：`/speaker-analysis/`
-- 模型目錄：`/model-catalog.json`
+- 模型目錄（Trace 1.5+）：`/model-catalog-v2.json`
+- 舊版模型目錄（Trace 1.4 及以前凍結版，勿覆寫）：`/model-catalog.json`
 
 這個 repo 不放 app source code、API key、token、analytics 或 server-side logic。
 

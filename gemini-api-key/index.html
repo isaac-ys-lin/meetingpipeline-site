@@ -43,7 +43,7 @@
         </header>
         <main id="main-content">
           <article class="content guide">
-            <p class="eyebrow">最後更新：2026 年 9 月 28 日</p>
+            <p class="eyebrow">最後更新：2026 年 12 月 6 日</p>
             <h1>Gemini API Key 申請教學。</h1>
             <p class="lede">
               Trace 採用使用者自備 Gemini API key。你可以在 Google AI Studio 建立 key，再到 app 的「設定」貼上使用。
@@ -127,7 +127,7 @@
 
             <h2 id="meeting-background">會議背景</h2>
             <p>
-              錄製或匯入音檔時，Trace 可以讓你補上會議背景，例如客戶名稱、產品名稱、議程、常用縮寫或說話人脈絡。這些文字會與音檔、逐字稿、模板與生成草稿一起送到 Google Gemini API，幫助 Gemini 更準確辨識專有名詞與領域用語。
+              錄製或匯入音檔時，Trace 可以讓你補上會議背景，例如客戶名稱、產品名稱、議程、常用縮寫或說話人脈絡。這些文字會送到 Google Gemini API，協助支援文字提示的轉錄模式辨識專有名詞與領域用語，並用於後續會議紀錄整理（使用 Gemini 3.5 Transcribe 時，會議背景用於後續分析，不保證改善原生逐字稿的名詞辨識）。
             </p>
             <p>
               會議背景建議保持簡短、具體；多數會議用一到五個重點就足夠。不要貼上 API key、密碼、私人憑證，或任何你不想交由 Gemini 處理的資訊。
@@ -138,7 +138,7 @@
 
             <h2>會送到 Gemini 的資料</h2>
             <p>
-              為了完成轉錄、會議紀錄整理、分析與事實檢核，Trace 會把匯入的音檔、逐字稿、你輸入的會議背景，以及 Gemini 產生或 app 整理出的生成結果送到 Google Gemini API。
+              在 Trace 1.5 及以上版本，為了完成轉錄、會議紀錄整理與分析（Trace 1.4 與先前版本亦包含選用事實檢核），Trace 會把匯入的音檔、逐字稿、你輸入的會議背景，以及 Gemini 產生或 app 整理出的生成結果送到 Google Gemini API。
             </p>
             <p>
               Gemini API key 只存在 iOS Keychain，不會寫進會議紀錄、逐字稿、Markdown 匯出檔或 app 內的會議資料。更多資料處理方式請看 <a href="../privacy/">Trace 隱私政策</a>。
