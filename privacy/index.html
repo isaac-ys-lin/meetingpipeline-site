@@ -43,7 +43,7 @@
         </header>
         <main id="main-content">
           <article class="content">
-            <p class="eyebrow">最後更新：2026 年 9 月 2 日</p>
+            <p class="eyebrow">最後更新：2026 年 12 月 6 日</p>
             <h1>Trace 隱私政策。</h1>
             <p class="lede">
               Trace 採用使用者自備 Gemini API key，不內建帳號、API key 或雲端同步服務。本頁說明音檔、Apple Watch 本機錄音與傳輸、逐字稿、會議背景、生成內容、本機儲存與 tracking 的處理方式。
@@ -57,7 +57,7 @@
                 </thead>
                 <tbody>
                   <tr><td data-label="資料">錄音與音檔（含 Apple Watch 錄音）</td><td data-label="存在哪裡">iPhone 本機；手錶錄音在 iPhone 確認收到前留在手錶</td><td data-label="什麼時候送出、送給誰">你同意後，為轉錄送到 Google Gemini；處理完成、取消或失敗後，Trace 盡力刪除暫存</td><td data-label="你可以">刪除會議紀錄；在「設定」撤回同意</td></tr>
-                  <tr><td data-label="資料">逐字稿、會議背景、模板指示與生成結果</td><td data-label="存在哪裡">iPhone 本機</td><td data-label="什麼時候送出、送給誰">你同意後，為整理、分析與事實檢核送到 Google Gemini</td><td data-label="你可以">刪除，或用 iOS 分享、匯出</td></tr>
+                  <tr><td data-label="資料">逐字稿、會議背景、模板指示與生成結果</td><td data-label="存在哪裡">iPhone 本機</td><td data-label="什麼時候送出、送給誰">你同意後，為整理與分析送到 Google Gemini（Trace 1.4 與先前版本亦用於選用事實檢核）</td><td data-label="你可以">刪除，或用 iOS 分享、匯出</td></tr>
                   <tr><td data-label="資料">Gemini API key</td><td data-label="存在哪裡">只存在 iOS 鑰匙圈</td><td data-label="什麼時候送出、送給誰">只用來呼叫 Google Gemini API，不寫入紀錄或匯出檔</td><td data-label="你可以">在「設定」移除</td></tr>
                   <tr><td data-label="資料">帳號與追蹤</td><td data-label="存在哪裡">Trace 不要求帳號</td><td data-label="什麼時候送出、送給誰">不追蹤你，也不用於廣告</td><td data-label="你可以">不需要任何設定</td></tr>
                 </tbody>
@@ -67,7 +67,7 @@
 
             <h2>概覽</h2>
             <p>
-              Trace 是一款 iPhone、iPad 與 Apple Watch app，用來錄製或匯入會議音檔，並整理成逐字稿、會議紀錄、決策、風險、待辦與事實檢核內容。Trace 採用使用者自備 Gemini API key 的模式，不內建帳號、不內建 API key，也不提供內建雲端同步服務。
+              Trace 是一款 iPhone、iPad 與 Apple Watch app，用來錄製或匯入會議音檔，並整理成逐字稿、會議紀錄、決策、風險與待辦事項（Trace 1.4 與先前版本亦提供選用事實檢核）。Trace 採用使用者自備 Gemini API key 的模式，不內建帳號、不內建 API key，也不提供內建雲端同步服務。
             </p>
             <p>
               Trace 也提供 Apple Watch app，可在手錶本機錄音。完成的錄音會透過裝置對裝置傳輸從 Apple Watch 送到已配對的 iPhone，並在下次開啟 Trace 時出現在 iPhone「錄音」區；這不是雲端同步，也不會傳給 Trace 的伺服器。手錶會保留本機副本，直到 iPhone 確認已穩定收到；若暫時無法傳送，會在連線恢復後重試。
@@ -80,12 +80,12 @@
               <li>逐字稿。</li>
               <li>使用者輸入的會議背景。</li>
               <li>使用者選擇或編輯的模板指示。</li>
-              <li>Gemini 產生或 app 整理出的生成結果，例如會議紀錄、待辦、決策、風險與事實檢核內容。</li>
+              <li>Gemini 產生或 app 整理出的生成結果，例如會議紀錄、待辦、決策與風險（Trace 1.4 與先前版本亦包含選用事實檢核結果）。</li>
             </ul>
 
             <h3>何時送出、送給誰</h3>
             <p>
-              Trace 會從使用者的裝置收集上述內容，並只在完成使用者要求的功能時，傳送給第三方服務 Google Gemini API，用來完成轉錄、會議紀錄整理、分析與事實檢核。Trace 不會把這些內容用於廣告或跨 app／網站 tracking。
+              Trace 會從使用者的裝置收集上述內容，並只在完成使用者要求的功能時，傳送給第三方服務 Google Gemini API：在 Trace 1.5 及以上版本用於轉錄、內容整理與分析（Trace 1.4 與先前版本亦用於選用事實檢核）。Trace 不會把這些內容用於廣告或跨 app／網站 tracking。
             </p>
             <p>
               在第一次傳送前，Trace 會在 app 內列出資料類型、接收方與用途，並取得使用者的明確同意。未同意或撤回同意後，Trace 不會開始新的 Gemini 轉錄，也不會在背景自動重試傳送。使用者可隨時在「設定」撤回同意；若日後揭露內容有實質變更，Trace 會再次取得同意。

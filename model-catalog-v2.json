@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 2,
+  "updatedAt": "2026-12-06",
+  "models": [
+    {
+      "id": "gemini-transcribe",
+      "kind": "transcription",
+      "label": "Gemini 3.5 Transcribe",
+      "provider": "gemini",
+      "modelID": "gemini-3.5-transcribe",
+      "status": "stable",
+      "recommended": true,
+      "settingsHint": "品質優先，說話者標籤與可定位的時間戳較精準",
+      "settingsHintEn": "Higher quality. More precise speaker labels and locatable timestamps.",
+      "capabilities": {
+        "supportsMeetingBackground": true,
+        "supportsFileUpload": true,
+        "defaultChunkDurationSeconds": 1800,
+        "maxUploadBytes": null,
+        "transcriptionTransport": "nativeTranscribe"
+      }
+    },
+    {
+      "id": "gemini-flash",
+      "kind": "transcription",
+      "label": "Gemini 3.5 Flash-Lite",
+      "provider": "gemini",
+      "modelID": "gemini-3.5-flash-lite",
+      "status": "stable",
+      "recommended": false,
+      "settingsHint": "速度快，適合一般會議與較低成本流程",
+      "settingsHintEn": "Fast and lower cost, good for everyday meetings",
+      "capabilities": {
+        "supportsMeetingBackground": true,
+        "supportsFileUpload": true,
+        "defaultChunkDurationSeconds": 1800,
+        "maxUploadBytes": null,
+        "transcriptionTransport": "generateContent"
+      }
+    },
+    {
+      "id": "gemini-flash-analysis",
+      "kind": "analysis",
+      "label": "Gemini 3.5 Flash-Lite",
+      "provider": "gemini",
+      "modelID": "gemini-3.5-flash-lite",
+      "fallbackModelIDs": [],
+      "status": "stable",
+      "recommended": false,
+      "settingsHint": "速度快，適合一般會議紀錄整理",
+      "settingsHintEn": "Fast, good for everyday meeting notes",
+      "thinkingLevel": null,
+      "capabilities": {
+        "supportsMeetingBackground": true,
+        "supportsFileUpload": false,
+        "defaultChunkDurationSeconds": 1800,
+        "maxUploadBytes": null
+      }
+    },
+    {
+      "id": "gemini-pro-analysis",
+      "kind": "analysis",
+      "label": "Gemini 4 Hydrogen",
+      "provider": "gemini",
+      "modelID": "gemini-4-hydrogen",
+      "fallbackModelIDs": [
+        "gemini-3.5-flash-lite"
+      ],
+      "status": "stable",
+      "recommended": true,
+      "settingsHint": "品質優先，適合長會議、策略討論或專有名詞多的紀錄",
+      "settingsHintEn": "Higher quality, good for long or jargon-heavy meetings",
+      "thinkingLevel": "low",
+      "capabilities": {
+        "supportsMeetingBackground": true,
+        "supportsFileUpload": false,
+        "defaultChunkDurationSeconds": 1800,
+        "maxUploadBytes": null
+      }
+    },
+    {
+      "id": "gemini-deep-analysis",
+      "kind": "analysis",
+      "label": "Gemini 4 Neon",
+      "provider": "gemini",
+      "modelID": "gemini-4-neon",
+      "fallbackModelIDs": [
+        "gemini-4-hydrogen",
+        "gemini-3.5-flash-lite"
+      ],
+      "status": "stable",
+      "recommended": false,
+      "settingsHint": "深度分析與複雜討論整理，需付費 Gemini 專案（無免費額度）",
+      "settingsHintEn": "Deep analysis for complex meetings. Requires a paid Gemini project (no free tier).",
+      "thinkingLevel": "medium",
+      "capabilities": {
+        "supportsMeetingBackground": true,
+        "supportsFileUpload": false,
+        "defaultChunkDurationSeconds": 1800,
+        "maxUploadBytes": null
+      }
+    }
+  ]
+}

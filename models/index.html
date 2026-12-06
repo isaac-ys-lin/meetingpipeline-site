@@ -43,44 +43,49 @@
         </header>
         <main id="main-content">
           <article class="content guide">
-            <p class="eyebrow">最後更新：2026 年 9 月 3 日</p>
+            <p class="eyebrow">最後更新：2026 年 12 月 6 日</p>
             <h1>Trace 模型與成本。</h1>
             <p class="lede">
-              一小時會議，用推薦的 Transcribe＋Flash-Lite 組合約 NT$10；只要文字草稿，全部用 Flash-Lite 約 NT$3。在 Google 免費額度內不收 API 費用。
+              一小時會議，用預設推薦的 Transcribe＋Gemini 4 Hydrogen 組合約 NT$11.3～12.4（USD 0.375）；只要文字草稿，全部用 Flash-Lite 約 NT$3.2～3.5（USD 0.105）。Flash-Lite、Transcribe 與 Hydrogen 在 Google 免費額度內不收 API 費用；深度整理用的 Gemini 4 Neon 僅提供付費專案。
             </p>
 
             <h2 id="cost-per-hour">一小時會議，大約多少錢？</h2>
               <figure class="bar-chart">
                 <div class="bar-row">
-                  <span class="bar-label">Google 免費額度內</span>
+                  <span class="bar-label">Google 免費額度內（不含 Neon）</span>
                   <span class="bar-track" aria-hidden="true"><span class="bar" style="width: 0%"></span></span>
-                  <span class="bar-value">NT$0<small>不收 API 費用</small></span>
+                  <span class="bar-value">NT$0<small>Flash-Lite／Transcribe／Hydrogen 適用</small></span>
                 </div>
                 <div class="bar-row">
                   <span class="bar-label">全部 Flash-Lite</span>
-                  <span class="bar-track" aria-hidden="true"><span class="bar" style="width: 31.1%"></span></span>
+                  <span class="bar-track" aria-hidden="true"><span class="bar" style="width: 23.3%"></span></span>
                   <span class="bar-value">約 NT$3.2～3.5<small>USD 0.105</small></span>
                 </div>
                 <div class="bar-row">
-                  <span class="bar-label">Flash-Lite 轉錄＋3.8 Flash 整理</span>
-                  <span class="bar-track" aria-hidden="true"><span class="bar" style="width: 36.1%"></span></span>
-                  <span class="bar-value">約 NT$3.7～4.0<small>USD 0.122</small></span>
+                  <span class="bar-label">Flash-Lite 轉錄＋Hydrogen 整理</span>
+                  <span class="bar-track" aria-hidden="true"><span class="bar" style="width: 35.3%"></span></span>
+                  <span class="bar-value">約 NT$4.8～5.2<small>USD 0.159</small></span>
                 </div>
                 <div class="bar-row">
-                  <span class="bar-label">Transcribe 轉錄＋Flash-Lite 整理<span class="bar-badge">推薦組合</span></span>
-                  <span class="bar-track" aria-hidden="true"><span class="bar" style="width: 95.0%"></span></span>
+                  <span class="bar-label">Transcribe 轉錄＋Flash-Lite 整理</span>
+                  <span class="bar-track" aria-hidden="true"><span class="bar" style="width: 71.3%"></span></span>
                   <span class="bar-value">約 NT$9.6～10.6<small>USD 0.321</small></span>
                 </div>
                 <div class="bar-row">
-                  <span class="bar-label">Transcribe 轉錄＋3.8 Flash 整理</span>
-                  <span class="bar-track" aria-hidden="true"><span class="bar" style="width: 100%"></span></span>
-                  <span class="bar-value">約 NT$10.1～11.2<small>USD 0.338</small></span>
+                  <span class="bar-label">Transcribe 轉錄＋Hydrogen 整理<span class="bar-badge">預設推薦</span></span>
+                  <span class="bar-track" aria-hidden="true"><span class="bar" style="width: 83.3%"></span></span>
+                  <span class="bar-value">約 NT$11.3～12.4<small>USD 0.375</small></span>
                 </div>
-                <figcaption>以 Google 付費層級價格估算一小時會議，NTD 以 1 USD 約 30～33 元換算。Google 價格、免費額度與速率限制會調整，實際以你的 Google 帳單為準。</figcaption>
+                <div class="bar-row">
+                  <span class="bar-label">Transcribe 轉錄＋Neon 深度整理（需付費專案）</span>
+                  <span class="bar-track" aria-hidden="true"><span class="bar" style="width: 100%"></span></span>
+                  <span class="bar-value">約 NT$13.5～14.9<small>USD 0.450</small></span>
+                </div>
+                <figcaption>以 Google 付費層級價格估算一小時會議，NTD 以 1 USD 約 30～33 元換算。Gemini 4 的思考 token（thinking tokens）會併入輸出 token 計費。Google 價格、免費額度與速率限制會調整，實際以你的 Google 帳單為準。</figcaption>
               </figure>
 
             <h2 id="free-tier">多數人從免費 API key 開始</h2>
-            <p class="free-lead"><strong class="free-amount">NT$0</strong><span>在 Google 免費額度內，三個模型都不收 API 費用。上方金額是超過額度、或專案開通付費後的參考。</span></p>
+            <p class="free-lead"><strong class="free-amount">NT$0</strong><span>在 Google 免費額度內，Gemini 3.5 Flash-Lite、Gemini 3.5 Transcribe 與 Gemini 4 Hydrogen 都不收 API 費用。Gemini 4 Neon 沒有免費額度，需要已開通帳單的付費 Gemini 專案。上方金額是超過額度或開通付費後的參考。</span></p>
             <div class="feature-grid">
               <div class="feature">
                 <h3>額度看專案，不看 key</h3>
@@ -102,21 +107,43 @@
             <p class="fine-print">專案開通帳單後改依付費價格計費。Google 沒有公開免費額度的固定數字，實際限制請到 Google AI Studio 的 Rate Limit 頁查看。還沒有 key？請看 <a href="../gemini-api-key/">Gemini API Key 教學</a>。</p>
 
             <h2 id="choose-model">要選哪個模型？</h2>
-            <div class="model-grid model-grid--three">
+            <div class="model-grid">
+              <section class="model-card">
+                <h3>Gemini 3.5 Transcribe</h3>
+                <dl>
+                  <div>
+                    <dt>用途</dt>
+                    <dd>轉錄（精準・預設推薦）</dd>
+                  </div>
+                  <div>
+                    <dt>一小時成本</dt>
+                    <dd>約 USD 0.30（音訊輸入 USD 0.003／分＋逐字稿輸出 USD 0.002／分）</dd>
+                  </div>
+                  <div>
+                    <dt>時間戳與額度</dt>
+                    <dd>原生時間資訊，驗證後可定位，並有說話者標籤；提供免費額度</dd>
+                  </div>
+                  <div>
+                    <dt>適合</dt>
+                    <dd>需要精準定位或區分說話者的會議</dd>
+                  </div>
+                </dl>
+                <p class="model-code"><code>gemini-3.5-transcribe</code></p>
+              </section>
               <section class="model-card">
                 <h3>Gemini 3.5 Flash-Lite</h3>
                 <dl>
                   <div>
                     <dt>用途</dt>
-                    <dd>轉錄，也能整理會議紀錄</dd>
+                    <dd>轉錄（快速省錢），也能整理會議紀錄（省錢）</dd>
                   </div>
                   <div>
                     <dt>一小時成本</dt>
                     <dd>轉錄約 USD 0.084，整理約 USD 0.021</dd>
                   </div>
                   <div>
-                    <dt>時間戳</dt>
-                    <dd>由模型推估，可能和實際秒數有落差</dd>
+                    <dt>時間戳與額度</dt>
+                    <dd>由模型推估，可能和實際秒數有落差；提供免費額度</dd>
                   </div>
                   <div>
                     <dt>適合</dt>
@@ -126,51 +153,51 @@
                 <p class="model-code"><code>gemini-3.5-flash-lite</code></p>
               </section>
               <section class="model-card">
-                <h3>Gemini 3.8 Flash</h3>
+                <h3>Gemini 4 Hydrogen</h3>
                 <dl>
                   <div>
                     <dt>用途</dt>
-                    <dd>整理會議紀錄</dd>
+                    <dd>整理會議紀錄（標準・預設推薦）</dd>
                   </div>
                   <div>
                     <dt>一小時成本</dt>
-                    <dd>整理約 USD 0.038</dd>
+                    <dd>整理約 USD 0.075（約 NT$2.3～2.5；思考 token 併入輸出計費）</dd>
                   </div>
                   <div>
-                    <dt>時間戳</dt>
-                    <dd>不負責轉錄</dd>
+                    <dt>免費額度</dt>
+                    <dd>提供免費額度；開通付費後依標準單價計費</dd>
                   </div>
                   <div>
                     <dt>適合</dt>
-                    <dd>策略討論、專有名詞多、需要完整紀錄</dd>
+                    <dd>長會議、策略討論、專有名詞多、需要完整紀錄</dd>
                   </div>
                 </dl>
-                <p class="model-code"><code>gemini-3.8-flash</code></p>
+                <p class="model-code"><code>gemini-4-hydrogen</code></p>
               </section>
               <section class="model-card">
-                <h3>Gemini 3.5 Transcribe</h3>
+                <h3>Gemini 4 Neon</h3>
                 <dl>
                   <div>
                     <dt>用途</dt>
-                    <dd>轉錄</dd>
+                    <dd>整理會議紀錄（深度・需付費專案）</dd>
                   </div>
                   <div>
                     <dt>一小時成本</dt>
-                    <dd>約 USD 0.30，依音訊時間計費</dd>
+                    <dd>整理約 USD 0.150（約 NT$4.5～5.0；思考 token 併入輸出計費）</dd>
                   </div>
                   <div>
-                    <dt>時間戳</dt>
-                    <dd>原生時間資訊，驗證後可定位，並有說話者標籤</dd>
+                    <dt>免費額度</dt>
+                    <dd>無免費額度，需已開通帳單的付費 Gemini 專案</dd>
                   </div>
                   <div>
                     <dt>適合</dt>
-                    <dd>需要精準定位或區分說話者的會議</dd>
+                    <dd>複雜議題、跨部門策略討論與需要深度歸納的紀錄</dd>
                   </div>
                 </dl>
-                <p class="model-code"><code>gemini-3.5-transcribe</code></p>
+                <p class="model-code"><code>gemini-4-neon</code></p>
               </section>
             </div>
-            <p>轉錄和整理可以分開選。Flash-Lite 的時間戳由模型生成，需要精準定位時，建議在時間戳前後幾分鐘找；Transcribe 的時間資訊經 Trace 驗證後才用於定位，未通過驗證的片段仍會標示為估算時間。</p>
+            <p>轉錄和整理可以分開選。Flash-Lite 的時間戳由模型生成，需要精準定位時，建議在時間戳前後幾分鐘找；Transcribe 的時間資訊經 Trace 驗證後才用於定位，未通過驗證的片段仍會標示為估算時間。若選用 Gemini 4 Neon 但專案未開通付費，整理階段會自動改用 Hydrogen，最後再回退到 Flash-Lite。</p>
 
             <h2 id="cost-breakdown">錢花在哪裡？</h2>
               <figure class="bar-chart">
@@ -185,42 +212,42 @@
                   <span class="bar-value">USD 0.12<small>約 USD 0.002 / 分鐘</small></span>
                 </div>
                 <div class="bar-row">
-                  <span class="bar-label">會議紀錄整理（Flash-Lite）</span>
-                  <span class="bar-track" aria-hidden="true"><span class="bar" style="width: 11.7%"></span></span>
-                  <span class="bar-value">USD 0.021<small>20,000 / 6,000 tokens</small></span>
+                  <span class="bar-label">會議紀錄整理（Gemini 4 Hydrogen）</span>
+                  <span class="bar-track" aria-hidden="true"><span class="bar" style="width: 41.7%"></span></span>
+                  <span class="bar-value">USD 0.075<small>20,000 / 6,000 tokens（含思考）</small></span>
                 </div>
-                <figcaption>推薦組合的一小時成本組成，合計約 USD 0.321。Transcribe 依音訊時間計費，佔了九成以上，換來說話者標籤和可定位的時間戳；整理用 Flash-Lite 只要約 USD 0.02。</figcaption>
+                <figcaption>預設推薦組合的一小時成本組成，合計約 USD 0.375。Transcribe 依音訊時間計費（USD 0.30），換來說話者標籤和可定位的時間戳；Hydrogen 整理約 USD 0.075（含思考 token）。</figcaption>
               </figure>
 
             <h2 id="cost-by-length">會議越長，成本跟著增加</h2>
               <figure class="bar-chart">
                 <div class="bar-row">
                   <span class="bar-label">30 分鐘</span>
-                  <span class="bar-track" aria-hidden="true"><span class="bar" style="width: 25.1%"></span></span>
-                  <span class="bar-value">約 NT$4.8～5.3<small>USD 0.161</small></span>
+                  <span class="bar-track" aria-hidden="true"><span class="bar" style="width: 25.3%"></span></span>
+                  <span class="bar-value">約 NT$5.7～6.2<small>USD 0.189</small></span>
                 </div>
                 <div class="bar-row">
                   <span class="bar-label">60 分鐘</span>
-                  <span class="bar-track" aria-hidden="true"><span class="bar" style="width: 50.1%"></span></span>
-                  <span class="bar-value">約 NT$9.6～10.6<small>USD 0.321</small></span>
+                  <span class="bar-track" aria-hidden="true"><span class="bar" style="width: 50.2%"></span></span>
+                  <span class="bar-value">約 NT$11.3～12.4<small>USD 0.375</small></span>
                 </div>
                 <div class="bar-row">
                   <span class="bar-label">120 分鐘</span>
                   <span class="bar-track" aria-hidden="true"><span class="bar" style="width: 100%"></span></span>
-                  <span class="bar-value">約 NT$19.2～21.2<small>USD 0.641</small></span>
+                  <span class="bar-value">約 NT$22.4～24.7<small>USD 0.747</small></span>
                 </div>
-                <figcaption>推薦組合。Transcribe 按分鐘計費，成本和會議長度成正比。</figcaption>
+                <figcaption>預設推薦組合（Transcribe 轉錄＋Hydrogen 整理）。Transcribe 按分鐘計費，整理隨逐字稿長度等比增加。</figcaption>
               </figure>
 
-            <h2>其他成本：會議背景與檢核</h2>
+            <h2>其他成本：會議背景與思考 token</h2>
             <p>
               匯入音檔時，可以補上會議背景，例如客戶名稱、產品、議題或常用縮寫。背景資訊可協助支援文字提示的轉錄模式辨識專有名詞，也可用於後續內容整理。Gemini 3.5 Transcribe 的時間戳與說話人功能不支援自訂詞彙提示；使用這個模式時，背景資訊用於後續分析，不保證改善原生逐字稿的名詞辨識。請參考 <a href="https://ai.google.dev/gemini-api/docs/transcribe#custom-vocabulary" rel="noreferrer">Google 功能相容性說明</a>。
             </p>
             <p>
-              這些上下文會增加少量文字 input tokens，但成本通常很低。以 2,000 input tokens 粗估，3.5 Flash-Lite input 約 USD 0.0006，不到 NTD 0.02 元；若進入 3.8 Flash 分析，約 USD 0.0015，大約是 NTD 0.05 元。
+              這些上下文會增加少量文字 input tokens，但成本通常很低。以 2,000 input tokens 粗估，3.5 Flash-Lite input 約 USD 0.0006（不到 NTD 0.02 元）；進入 Gemini 4 Hydrogen 分析約 USD 0.003（約 NTD 0.1 元）；進入 Gemini 4 Neon 分析約 USD 0.006（約 NTD 0.2 元）。
             </p>
-            <p class="cost-callout">
-              <strong>事實檢核成本：</strong>若另外執行約 16,000 input／3,000 output tokens 的 3.8 Flash 檢核，1 小時會議可再抓約 <strong>USD 0.023 (NTD 0.7～0.8 元)</strong> 的量級。
+            <p>
+              Gemini 4 的思考 token（thinking tokens）會依各模型的輸出單價計費。Trace 預設對 Hydrogen 使用較節制的 <code>low</code> 思考層級、對 Neon 使用 <code>medium</code> 思考層級；實際思考用量會依議題複雜度與逐字稿密度而異。
             </p>
             <p>
               本頁的 cached audio input 只用來抓成本量級；Trace 不會替使用者建立後端快取。若 Google 對音訊重複引用或快取命中採用不同計算，請以你的 Google 帳單與官方 pricing 為準。
@@ -236,8 +263,8 @@
                 長音訊可能會分段處理。同一段音訊在流程中被再次引用時，Google 帳單可能以 cached audio input 計算。本頁用這個情境估算常見量級，也列出未命中 cached input 時的保守上限。
               </p>
               <div class="formula-box" aria-label="成本公式">
-                <p><strong>轉錄成本</strong> = 音訊 normal input + 可能的 cached audio input + 逐字稿文字 input + 逐字稿 JSON output。</p>
-                <p><strong>分析成本</strong> = (完整逐字稿 + 會議背景 / 模板 / 分析指令) × 分析模型 input 單價 + 會議紀錄 output tokens × 分析模型 output 單價。</p>
+                <p><strong>轉錄成本</strong> = Transcribe 按分鐘計費（USD 0.005／分），或 Flash-Lite 的音訊 normal input + 可能的 cached audio input + 逐字稿文字 input + 逐字稿 JSON output。</p>
+                <p><strong>分析成本</strong> = (完整逐字稿 + 會議背景 / 模板 / 分析指令) × 分析模型 input 單價 + (會議紀錄 output tokens + 思考 tokens) × 分析模型 output 單價。</p>
                 <p><strong>總成本</strong> = 轉錄成本 + 分析成本</p>
               </div>
 
@@ -246,12 +273,12 @@
                 <section>
                   <span class="assumption-label">價格基準</span>
                   <strong>Google paid tier</strong>
-                  <p>3.5 Flash-Lite input（含音訊）USD 0.30 / 1M、cached input USD 0.03 / 1M、output USD 2.50 / 1M。3.8 Flash 在 2026 年 12 月 31 日前 input USD 0.75 / 1M、cached input USD 0.075 / 1M、output USD 3.75 / 1M；2027 年起官方單價將調整。Gemini 3.5 Transcribe 不依 token 計價，改以音訊時間計費，約 USD 0.005 / 分鐘。</p>
+                  <p>3.5 Flash-Lite：input USD 0.30 / 1M、cached USD 0.03 / 1M、output USD 2.50 / 1M（有免費額度）。Gemini 3.5 Transcribe：依音訊時間計費，USD 0.005 / 分鐘（音訊輸入 USD 0.003 + 逐字稿輸出 USD 0.002 = USD 0.30 / 小時，有免費額度）。Gemini 4 Hydrogen：input USD 1.50 / 1M、cached USD 0.075 / 1M、output USD 7.50 / 1M（思考併入輸出計費，有免費額度）。Gemini 4 Neon：input USD 3.00 / 1M、cached USD 0.15 / 1M、output USD 15.00 / 1M（思考併入輸出計費，無免費額度）。</p>
                 </section>
                 <section>
                   <span class="assumption-label">1 小時音訊</span>
                   <strong>約 115,200 tokens</strong>
-                  <p>以每秒 32 audio tokens 粗估。長音訊可能會分段處理；若同一段音訊在流程中重複引用，可能出現 cached audio input。</p>
+                  <p>Flash-Lite 以每秒 32 audio tokens 粗估。長音訊可能會分段處理；若同一段音訊在流程中重複引用，可能出現 cached audio input。Transcribe 則直接按分鐘計費。</p>
                 </section>
                 <section>
                   <span class="assumption-label">逐字稿 output</span>
@@ -274,17 +301,17 @@
                 <div>
                   <span>Analysis</span>
                   <strong>20,000 / 6,000</strong>
-                  <p>input / output tokens</p>
+                  <p>input / output tokens（含思考）</p>
                 </div>
               </div>
 
               <p class="note">
-                會議紀錄分析粗估使用 20,000 input tokens，並輸出 6,000 output tokens。訪談型會議、多人快速討論或逐字稿很密時可能更高；簡報停頓、沉默較多或輸出較精簡時可能更低。下方表格是方便閱讀的粗估，實際帳單以 Google 為準。NTD 換算以 1 USD 約 NTD 30～33 計算。
+                會議紀錄分析粗估使用 20,000 input tokens，並輸出 6,000 output tokens（包含 Gemini 4 思考 token）。訪談型會議、多人快速討論或逐字稿很密時可能更高；簡報停頓、沉默較多或輸出較精簡時可能更低。下方表格是方便閱讀的粗估，實際帳單以 Google 為準。NTD 換算以 1 USD 約 NTD 30～33 計算。
               </p>
 
-              <h3>1 小時會議流程拆解</h3>
+              <h3>1 小時會議流程拆解（Flash-Lite 轉錄＋Hydrogen 分析）</h3>
               <p id="default-cost-caveat">
-                以下用「3.5 Flash-Lite 轉錄 + 3.8 Flash 分析」作為範例估算，並採 3.8 Flash 在 2026 年 12 月 31 日前的標準單價。實際結果會因語速、語言、說話人數、會議背景、模板長度、輸出詳略、cached input 命中情況與 Google 最新價格而不同。
+                以下用「3.5 Flash-Lite 轉錄 + Gemini 4 Hydrogen 分析」示範 token 計價的流程拆解。實際結果會因語速、語言、說話人數、會議背景、模板長度、輸出詳略、思考 token 用量、cached input 命中情況與 Google 最新價格而不同。
               </p>
               <div class="table-wrap" role="region" aria-describedby="default-cost-caveat" aria-label="Trace 範例流程成本估算" tabindex="0">
                 <table class="cost-table">
@@ -317,22 +344,22 @@
                       <td>約 USD 0.045 (NTD 1.4～1.5 元)</td>
                     </tr>
                     <tr>
-                      <td>會議紀錄分析</td>
+                      <td>會議紀錄分析（Hydrogen）</td>
                       <td>約 20,000 input / 6,000 output tokens</td>
-                      <td>把逐字稿、會議背景、模板與分析指令整理成決策、風險、待辦與正式紀錄。</td>
-                      <td>約 USD 0.038 (NTD 1.1～1.2 元)</td>
+                      <td>把逐字稿、會議背景、模板與分析指令整理成決策、風險、待辦與正式紀錄（含思考 token）。</td>
+                      <td>約 USD 0.075 (NTD 2.3～2.5 元)</td>
                     </tr>
                     <tr>
                       <td><strong>基本總額</strong></td>
                       <td>1 小時會議</td>
-                      <td>3.5 Flash-Lite 轉錄 + 3.8 Flash 分析，含 cached audio input。</td>
-                      <td><strong>約 USD 0.122 (NTD 3.7～4.0 元)</strong></td>
+                      <td>3.5 Flash-Lite 轉錄 + Gemini 4 Hydrogen 分析，含 cached audio input。</td>
+                      <td><strong>約 USD 0.159 (NTD 4.8～5.2 元)</strong></td>
                     </tr>
                   </tbody>
                 </table>
               </div>
 
-              <h3>不同長度的成本範例</h3>
+              <h3>不同長度的成本範例（Flash-Lite 轉錄＋Hydrogen 分析）</h3>
               <div class="table-wrap" role="region" aria-label="不同長度的 Trace 成本範例" tabindex="0">
                 <table class="cost-table">
                   <caption>範例流程粗估，含 cached audio input 與未命中時的保守上限</caption>
@@ -350,22 +377,22 @@
                       <td>30 分鐘</td>
                       <td>短音訊流程</td>
                       <td>9,000 逐字稿 output；11,000 / 3,000 分析 tokens</td>
-                      <td>約 USD 0.060 (NTD 1.8～2.0 元)</td>
-                      <td>約 USD 0.060 (NTD 1.8～2.0 元)</td>
+                      <td>約 USD 0.079 (NTD 2.4～2.6 元)</td>
+                      <td>約 USD 0.079 (NTD 2.4～2.6 元)</td>
                     </tr>
                     <tr>
                       <td>60 分鐘</td>
                       <td>一般長音訊流程</td>
                       <td>18,000 逐字稿 output；20,000 / 6,000 分析 tokens</td>
-                      <td>約 USD 0.122 (NTD 3.7～4.0 元)</td>
-                      <td>約 USD 0.153 (NTD 4.6～5.0 元)</td>
+                      <td>約 USD 0.159 (NTD 4.8～5.2 元)</td>
+                      <td>約 USD 0.190 (NTD 5.7～6.3 元)</td>
                     </tr>
                     <tr>
                       <td>120 分鐘</td>
                       <td>較長音訊流程</td>
                       <td>36,000 逐字稿 output；38,000 / 12,000 分析 tokens</td>
-                      <td>約 USD 0.242 (NTD 7.3～8.0 元)</td>
-                      <td>約 USD 0.304 (NTD 9.1～10.0 元)</td>
+                      <td>約 USD 0.315 (NTD 9.5～10.4 元)</td>
+                      <td>約 USD 0.378 (NTD 11.3～12.5 元)</td>
                     </tr>
                   </tbody>
                 </table>
@@ -391,22 +418,28 @@
                       <td>最低成本，適合一般短會議或先跑草稿；分析能力較保守。</td>
                     </tr>
                     <tr>
-                      <td>範例組合</td>
-                      <td>3.5 Flash-Lite 轉錄，3.8 Flash 分析</td>
-                      <td>約 USD 0.122 (NTD 3.7～4.0 元)</td>
-                      <td>保留低成本轉錄，同時讓會議紀錄整理使用較強模型。</td>
+                      <td>Flash-Lite 轉錄＋Hydrogen 整理</td>
+                      <td>轉錄用 <code>gemini-3.5-flash-lite</code>，整理用 <code>gemini-4-hydrogen</code></td>
+                      <td>約 USD 0.159 (NTD 4.8～5.2 元)</td>
+                      <td>保留低成本轉錄，同時讓會議紀錄整理使用標準 Gemini 4 模型。</td>
                     </tr>
                     <tr>
-                      <td>推薦組合</td>
+                      <td>Transcribe 轉錄＋Flash-Lite 整理</td>
                       <td>轉錄用 <code>gemini-3.5-transcribe</code>（按分鐘計費），整理用 <code>gemini-3.5-flash-lite</code></td>
                       <td>約 USD 0.321 (NTD 9.6～10.6 元)</td>
                       <td>保留說話者標籤與可定位的時間戳，整理改用低成本模型。</td>
                     </tr>
                     <tr>
-                      <td>3.5 Transcribe 轉錄 + 3.8 Flash 分析</td>
-                      <td>轉錄用 <code>gemini-3.5-transcribe</code>（按分鐘計費），分析用 <code>gemini-3.8-flash</code></td>
-                      <td>約 USD 0.338 (NTD 10.1～11.2 元)</td>
-                      <td>成本最高，換取說話者標籤與可定位的時間戳。</td>
+                      <td>預設推薦組合（Transcribe＋Hydrogen）</td>
+                      <td>轉錄用 <code>gemini-3.5-transcribe</code>（按分鐘計費），整理用 <code>gemini-4-hydrogen</code></td>
+                      <td>約 USD 0.375 (NTD 11.3～12.4 元)</td>
+                      <td>同時兼顧精準時間戳、說話者標籤與高品質整理，且兩者皆有免費額度。</td>
+                    </tr>
+                    <tr>
+                      <td>深度整理組合（Transcribe＋Neon）</td>
+                      <td>轉錄用 <code>gemini-3.5-transcribe</code>（按分鐘計費），深度整理用 <code>gemini-4-neon</code></td>
+                      <td>約 USD 0.450 (NTD 13.5～14.9 元)</td>
+                      <td>最高整理深度，適合複雜討論；Neon 無免費額度，需使用付費 Gemini 專案。</td>
                     </tr>
                   </tbody>
                 </table>
@@ -417,7 +450,7 @@
             <ul>
               <li><a href="https://ai.google.dev/gemini-api/docs/models/gemini-3.5-flash-lite" rel="noreferrer">Gemini 3.5 Flash-Lite 模型文件</a></li>
               <li><a href="https://ai.google.dev/gemini-api/docs/models/gemini-3.5-transcribe" rel="noreferrer">Gemini 3.5 Transcribe 模型文件</a></li>
-              <li><a href="https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash" rel="noreferrer">Gemini 3.8 Flash 模型文件</a></li>
+              <li><a href="https://ai.google.dev/gemini-api/docs/models" rel="noreferrer">Gemini 模型總覽（含 Gemini 4 Hydrogen 與 Neon）</a></li>
               <li><a href="https://ai.google.dev/gemini-api/docs/pricing" rel="noreferrer">Gemini API pricing</a></li>
               <li><a href="https://ai.google.dev/gemini-api/docs/tokens" rel="noreferrer">Gemini token counting</a></li>
               <li><a href="https://ai.google.dev/gemini-api/docs/audio" rel="noreferrer">Gemini audio understanding</a></li>

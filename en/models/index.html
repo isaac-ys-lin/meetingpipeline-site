@@ -43,45 +43,49 @@
         </header>
         <main id="main-content">
           <article class="content guide">
-            <p class="eyebrow">Last updated: September 3, 2026</p>
+            <p class="eyebrow">Last updated: December 6, 2026</p>
             <h1>Trace Models &amp; Costs.</h1>
             <p class="lede">
-              A one-hour meeting costs about USD 0.32 with the recommended Transcribe + Flash-Lite combination, or about USD 0.11 with all Flash-Lite for a text draft. Nothing in API charges within Google's free tier.
+              A one-hour meeting costs about USD 0.375 (NTD 11.3 to 12.4) with the default recommended Transcribe + Gemini 4 Hydrogen combination, or about USD 0.105 (NTD 3.2 to 3.5) with all Flash-Lite for a text draft. Flash-Lite, Transcribe, and Hydrogen have no API charges within Google's free tier; Gemini 4 Neon for deep analysis requires a paid project.
             </p>
-
 
             <h2 id="cost-per-hour">What does a one-hour meeting cost?</h2>
               <figure class="bar-chart">
                 <div class="bar-row">
-                  <span class="bar-label">Within Google's free tier</span>
+                  <span class="bar-label">Within Google's free tier (excluding Neon)</span>
                   <span class="bar-track" aria-hidden="true"><span class="bar" style="width: 0%"></span></span>
-                  <span class="bar-value">USD 0<small>No API charges</small></span>
+                  <span class="bar-value">USD 0<small>Flash-Lite, Transcribe, and Hydrogen</small></span>
                 </div>
                 <div class="bar-row">
                   <span class="bar-label">All Flash-Lite</span>
-                  <span class="bar-track" aria-hidden="true"><span class="bar" style="width: 31.1%"></span></span>
+                  <span class="bar-track" aria-hidden="true"><span class="bar" style="width: 23.3%"></span></span>
                   <span class="bar-value">About USD 0.105<small>NTD 3.2 to 3.5</small></span>
                 </div>
                 <div class="bar-row">
-                  <span class="bar-label">Flash-Lite transcription + 3.8 Flash notes</span>
-                  <span class="bar-track" aria-hidden="true"><span class="bar" style="width: 36.1%"></span></span>
-                  <span class="bar-value">About USD 0.122<small>NTD 3.7 to 4.0</small></span>
+                  <span class="bar-label">Flash-Lite transcription + Hydrogen notes</span>
+                  <span class="bar-track" aria-hidden="true"><span class="bar" style="width: 35.3%"></span></span>
+                  <span class="bar-value">About USD 0.159<small>NTD 4.8 to 5.2</small></span>
                 </div>
                 <div class="bar-row">
-                  <span class="bar-label">Transcribe transcription + Flash-Lite notes<span class="bar-badge">Recommended</span></span>
-                  <span class="bar-track" aria-hidden="true"><span class="bar" style="width: 95.0%"></span></span>
+                  <span class="bar-label">Transcribe transcription + Flash-Lite notes</span>
+                  <span class="bar-track" aria-hidden="true"><span class="bar" style="width: 71.3%"></span></span>
                   <span class="bar-value">About USD 0.321<small>NTD 9.6 to 10.6</small></span>
                 </div>
                 <div class="bar-row">
-                  <span class="bar-label">Transcribe transcription + 3.8 Flash notes</span>
-                  <span class="bar-track" aria-hidden="true"><span class="bar" style="width: 100%"></span></span>
-                  <span class="bar-value">About USD 0.338<small>NTD 10.1 to 11.2</small></span>
+                  <span class="bar-label">Transcribe transcription + Hydrogen notes<span class="bar-badge">Default recommended</span></span>
+                  <span class="bar-track" aria-hidden="true"><span class="bar" style="width: 83.3%"></span></span>
+                  <span class="bar-value">About USD 0.375<small>NTD 11.3 to 12.4</small></span>
                 </div>
-                <figcaption>Estimated for a one-hour meeting at Google paid-tier prices. NTD uses about NTD 30 to 33 per USD. Google pricing, free quota, and rate limits change; your Google bill is what counts.</figcaption>
+                <div class="bar-row">
+                  <span class="bar-label">Transcribe transcription + Neon deep notes (paid project)</span>
+                  <span class="bar-track" aria-hidden="true"><span class="bar" style="width: 100%"></span></span>
+                  <span class="bar-value">About USD 0.450<small>NTD 13.5 to 14.9</small></span>
+                </div>
+                <figcaption>Estimated for a one-hour meeting at Google paid-tier prices. NTD uses about NTD 30 to 33 per USD. Gemini 4 thinking tokens are billed as output tokens. Google pricing, free quota, and rate limits change; your Google bill is what counts.</figcaption>
               </figure>
 
             <h2 id="free-tier">Most people start with a free API key</h2>
-            <p class="free-lead"><strong class="free-amount">USD 0</strong><span>Within Google's free tier, all three models are free of API charges. The amounts above apply once you exceed the allowance or enable billing.</span></p>
+            <p class="free-lead"><strong class="free-amount">USD 0</strong><span>Within Google's free tier, Gemini 3.5 Flash-Lite, Gemini 3.5 Transcribe, and Gemini 4 Hydrogen are free of API charges. Gemini 4 Neon has no free tier and requires a paid Gemini project with billing enabled. The amounts above apply once you exceed the allowance or enable billing.</span></p>
             <div class="feature-grid">
               <div class="feature">
                 <h3>Limits follow the project, not the key</h3>
@@ -103,21 +107,43 @@
             <p class="fine-print">Once billing is enabled, the project is charged at paid rates. Google does not publish fixed free-tier numbers; check the Rate Limit page in Google AI Studio. Need a key? See the <a href="../gemini-api-key/">Gemini API Key Guide</a>.</p>
 
             <h2 id="choose-model">Which model should you choose?</h2>
-            <div class="model-grid model-grid--three">
+            <div class="model-grid">
+              <section class="model-card">
+                <h3>Gemini 3.5 Transcribe</h3>
+                <dl>
+                  <div>
+                    <dt>Role</dt>
+                    <dd>Transcription (Precise, default recommended)</dd>
+                  </div>
+                  <div>
+                    <dt>Cost per hour</dt>
+                    <dd>About USD 0.30 (USD 0.003/min audio input + USD 0.002/min transcript output)</dd>
+                  </div>
+                  <div>
+                    <dt>Timestamps &amp; free tier</dt>
+                    <dd>Native timing, verified before use, with speaker labels; free tier available</dd>
+                  </div>
+                  <div>
+                    <dt>Best for</dt>
+                    <dd>Meetings that need precise seeking or speaker separation</dd>
+                  </div>
+                </dl>
+                <p class="model-code"><code>gemini-3.5-transcribe</code></p>
+              </section>
               <section class="model-card">
                 <h3>Gemini 3.5 Flash-Lite</h3>
                 <dl>
                   <div>
                     <dt>Role</dt>
-                    <dd>Transcription, and meeting notes too</dd>
+                    <dd>Transcription (Fast &amp; Low Cost), and meeting notes (Economy)</dd>
                   </div>
                   <div>
                     <dt>Cost per hour</dt>
                     <dd>About USD 0.084 to transcribe, USD 0.021 for notes</dd>
                   </div>
                   <div>
-                    <dt>Timestamps</dt>
-                    <dd>Generated by the model and may drift from the real time</dd>
+                    <dt>Timestamps &amp; free tier</dt>
+                    <dd>Generated by the model and may drift from real time; free tier available</dd>
                   </div>
                   <div>
                     <dt>Best for</dt>
@@ -127,51 +153,51 @@
                 <p class="model-code"><code>gemini-3.5-flash-lite</code></p>
               </section>
               <section class="model-card">
-                <h3>Gemini 3.8 Flash</h3>
+                <h3>Gemini 4 Hydrogen</h3>
                 <dl>
                   <div>
                     <dt>Role</dt>
-                    <dd>Meeting notes</dd>
+                    <dd>Meeting notes (Standard, default recommended)</dd>
                   </div>
                   <div>
                     <dt>Cost per hour</dt>
-                    <dd>About USD 0.038 for notes</dd>
+                    <dd>About USD 0.075 for notes (NTD 2.3 to 2.5; thinking tokens billed as output)</dd>
                   </div>
                   <div>
-                    <dt>Timestamps</dt>
-                    <dd>Not used for transcription</dd>
+                    <dt>Free tier</dt>
+                    <dd>Free tier available; billed at paid rates once billing is enabled</dd>
                   </div>
                   <div>
                     <dt>Best for</dt>
-                    <dd>Strategy discussions, heavy jargon, complete minutes</dd>
+                    <dd>Long meetings, strategy discussions, heavy jargon, complete minutes</dd>
                   </div>
                 </dl>
-                <p class="model-code"><code>gemini-3.8-flash</code></p>
+                <p class="model-code"><code>gemini-4-hydrogen</code></p>
               </section>
               <section class="model-card">
-                <h3>Gemini 3.5 Transcribe</h3>
+                <h3>Gemini 4 Neon</h3>
                 <dl>
                   <div>
                     <dt>Role</dt>
-                    <dd>Transcription</dd>
+                    <dd>Meeting notes (Deep, paid project required)</dd>
                   </div>
                   <div>
                     <dt>Cost per hour</dt>
-                    <dd>About USD 0.30, billed by audio duration</dd>
+                    <dd>About USD 0.150 for notes (NTD 4.5 to 5.0; thinking tokens billed as output)</dd>
                   </div>
                   <div>
-                    <dt>Timestamps</dt>
-                    <dd>Native timing, verified before use, with speaker labels</dd>
+                    <dt>Free tier</dt>
+                    <dd>No free tier; requires a paid Gemini project with billing enabled</dd>
                   </div>
                   <div>
                     <dt>Best for</dt>
-                    <dd>Meetings that need precise seeking or speaker separation</dd>
+                    <dd>Complex meetings, cross-topic strategy synthesis, and deeper analysis</dd>
                   </div>
                 </dl>
-                <p class="model-code"><code>gemini-3.5-transcribe</code></p>
+                <p class="model-code"><code>gemini-4-neon</code></p>
               </section>
             </div>
-            <p>Transcription and notes can use different models. Flash-Lite timestamps are generated by the model, so for precise seeking check a few minutes around the timestamp. Transcribe timing is verified by Trace before it is used for seeking; segments that fail verification are still marked as estimated.</p>
+            <p>Transcription and notes can use different models. Flash-Lite timestamps are generated by the model, so for precise seeking check a few minutes around the timestamp. Transcribe timing is verified by Trace before it is used for seeking; segments that fail verification are still marked as estimated. If Gemini 4 Neon is selected on a project without paid access, analysis falls back to Hydrogen and then Flash-Lite.</p>
 
             <h2 id="cost-breakdown">Where does the money go?</h2>
               <figure class="bar-chart">
@@ -186,42 +212,42 @@
                   <span class="bar-value">USD 0.12<small>About USD 0.002 / minute</small></span>
                 </div>
                 <div class="bar-row">
-                  <span class="bar-label">Meeting notes (Flash-Lite)</span>
-                  <span class="bar-track" aria-hidden="true"><span class="bar" style="width: 11.7%"></span></span>
-                  <span class="bar-value">USD 0.021<small>20,000 / 6,000 tokens</small></span>
+                  <span class="bar-label">Meeting notes (Gemini 4 Hydrogen)</span>
+                  <span class="bar-track" aria-hidden="true"><span class="bar" style="width: 41.7%"></span></span>
+                  <span class="bar-value">USD 0.075<small>20,000 / 6,000 tokens (incl. thinking)</small></span>
                 </div>
-                <figcaption>One hour with the recommended combination, about USD 0.321 in total. Transcribe is billed by audio duration and makes up more than 90 percent, in exchange for speaker labels and seekable timestamps; Flash-Lite notes add only about USD 0.02.</figcaption>
+                <figcaption>One hour with the default recommended combination, about USD 0.375 in total. Transcribe is billed by audio duration (USD 0.30) in exchange for speaker labels and seekable timestamps; Hydrogen notes add about USD 0.075 (including thinking tokens).</figcaption>
               </figure>
 
             <h2 id="cost-by-length">Longer meetings cost proportionally more</h2>
               <figure class="bar-chart">
                 <div class="bar-row">
                   <span class="bar-label">30 minutes</span>
-                  <span class="bar-track" aria-hidden="true"><span class="bar" style="width: 25.1%"></span></span>
-                  <span class="bar-value">About USD 0.161<small>NTD 4.8 to 5.3</small></span>
+                  <span class="bar-track" aria-hidden="true"><span class="bar" style="width: 25.3%"></span></span>
+                  <span class="bar-value">About USD 0.189<small>NTD 5.7 to 6.2</small></span>
                 </div>
                 <div class="bar-row">
                   <span class="bar-label">60 minutes</span>
-                  <span class="bar-track" aria-hidden="true"><span class="bar" style="width: 50.1%"></span></span>
-                  <span class="bar-value">About USD 0.321<small>NTD 9.6 to 10.6</small></span>
+                  <span class="bar-track" aria-hidden="true"><span class="bar" style="width: 50.2%"></span></span>
+                  <span class="bar-value">About USD 0.375<small>NTD 11.3 to 12.4</small></span>
                 </div>
                 <div class="bar-row">
                   <span class="bar-label">120 minutes</span>
                   <span class="bar-track" aria-hidden="true"><span class="bar" style="width: 100%"></span></span>
-                  <span class="bar-value">About USD 0.641<small>NTD 19.2 to 21.2</small></span>
+                  <span class="bar-value">About USD 0.747<small>NTD 22.4 to 24.7</small></span>
                 </div>
-                <figcaption>Recommended combination. Transcribe is billed per minute, so cost scales with meeting length.</figcaption>
+                <figcaption>Default recommended combination (Transcribe transcription + Hydrogen notes). Transcribe is billed per minute and notes scale proportionally with transcript length.</figcaption>
               </figure>
 
-            <h2>Other costs: meeting background and review</h2>
+            <h2>Other costs: meeting background and thinking tokens</h2>
             <p>
               When importing audio, you can add meeting background such as customer names, products, topics, or common acronyms. Background can help transcription modes that support text prompts recognize names and terms, and can inform the later analysis. Gemini 3.5 Transcribe does not support custom vocabulary alongside timestamps or speaker diarization; in this mode, background informs the later analysis and does not guarantee better name recognition in the native transcript. See <a href="https://ai.google.dev/gemini-api/docs/transcribe#custom-vocabulary" rel="noreferrer">Google’s feature compatibility guide</a>.
             </p>
             <p>
-              This context adds a small number of text input tokens, but the cost is usually low. At 2,000 input tokens, 3.5 Flash-Lite input is about USD 0.0006, under NTD 0.02. If it goes into 3.8 Flash analysis, it is about USD 0.0015, around NTD 0.05.
+              This context adds a small number of text input tokens, but the cost is usually low. At 2,000 input tokens, 3.5 Flash-Lite input is about USD 0.0006 (under NTD 0.02); Gemini 4 Hydrogen analysis is about USD 0.003 (around NTD 0.1); and Gemini 4 Neon analysis is about USD 0.006 (around NTD 0.2).
             </p>
-            <p class="cost-callout">
-              <strong>Fact-checking cost:</strong> An additional 3.8 Flash pass of about 16,000 input and 3,000 output tokens can add roughly <strong>USD 0.023 (NTD 0.7-0.8)</strong> for a 1-hour meeting.
+            <p>
+              Gemini 4 thinking tokens are billed at each model's output token rate. Trace defaults to <code>low</code> thinking for Hydrogen and <code>medium</code> thinking for Neon; actual thinking usage varies with topic complexity and transcript density.
             </p>
             <p>
               Cached audio input on this page is only used to estimate cost range. Trace does not create a backend cache for users. If Google calculates repeated audio references or cache hits differently, use your Google bill and the official pricing page as the source of truth.
@@ -237,8 +263,8 @@
                 Longer audio may be processed in stages. When the same audio segment is referenced again during the workflow, Google billing may treat it as cached audio input. This page uses that scenario for common estimates and also shows a conservative upper bound when cached input does not apply.
               </p>
               <div class="formula-box" aria-label="Cost formula">
-                <p><strong>Transcription cost</strong> = normal audio input + possible cached audio input + transcript text input + transcript JSON output.</p>
-                <p><strong>Analysis cost</strong> = (full transcript + meeting background / template / analysis instructions) x analysis model input price + meeting-note output tokens x analysis model output price.</p>
+                <p><strong>Transcription cost</strong> = Transcribe per-minute billing (USD 0.005 / min), or Flash-Lite normal audio input + possible cached audio input + transcript text input + transcript JSON output.</p>
+                <p><strong>Analysis cost</strong> = (full transcript + meeting background / template / analysis instructions) x analysis model input price + (meeting-note output tokens + thinking tokens) x analysis model output price.</p>
                 <p><strong>Total cost</strong> = transcription cost + analysis cost</p>
               </div>
 
@@ -247,12 +273,12 @@
                 <section>
                   <span class="assumption-label">Price basis</span>
                   <strong>Google paid tier</strong>
-                  <p>3.5 Flash-Lite input (including audio) is USD 0.30 / 1M, cached input USD 0.03 / 1M, and output USD 2.50 / 1M. Through December 31, 2026, 3.8 Flash input is USD 0.75 / 1M, cached input USD 0.075 / 1M, and output USD 3.75 / 1M; Google lists new rates starting in 2027. Gemini 3.5 Transcribe is billed by audio duration, about USD 0.005 / min, rather than tokens.</p>
+                  <p>3.5 Flash-Lite: input USD 0.30 / 1M, cached USD 0.03 / 1M, output USD 2.50 / 1M (free tier available). Gemini 3.5 Transcribe: billed by audio duration at USD 0.005 / min (USD 0.003 audio input + USD 0.002 transcript output = USD 0.30 / hr, free tier available). Gemini 4 Hydrogen: input USD 1.50 / 1M, cached USD 0.075 / 1M, output USD 7.50 / 1M (thinking tokens billed as output, free tier available). Gemini 4 Neon: input USD 3.00 / 1M, cached USD 0.15 / 1M, output USD 15.00 / 1M (thinking tokens billed as output, paid tier only / no free tier).</p>
                 </section>
                 <section>
                   <span class="assumption-label">1 hour of audio</span>
                   <strong>About 115,200 tokens</strong>
-                  <p>Estimated at 32 audio tokens per second. Longer audio may be processed in segments. Reusing the same audio in the workflow may create cached audio input.</p>
+                  <p>Estimated at 32 audio tokens per second for Flash-Lite. Longer audio may be processed in segments, and reusing the same audio may create cached audio input. Transcribe is billed directly per minute.</p>
                 </section>
                 <section>
                   <span class="assumption-label">Transcript output</span>
@@ -275,17 +301,17 @@
                 <div>
                   <span>Analysis</span>
                   <strong>20,000 / 6,000</strong>
-                  <p>input / output tokens</p>
+                  <p>input / output tokens (incl. thinking)</p>
                 </div>
               </div>
 
               <p class="note">
-                The meeting-note analysis estimate uses 20,000 input tokens and 6,000 output tokens. Interview-style meetings, fast multi-speaker discussions, or dense transcripts may be higher. Presentations with more silence or shorter output may be lower. The tables below are practical estimates for reading, while your actual bill is determined by Google. NTD conversion uses about NTD 30 to 33 per USD.
+                The meeting-note analysis estimate uses 20,000 input tokens and 6,000 output tokens (including Gemini 4 thinking tokens). Interview-style meetings, fast multi-speaker discussions, or dense transcripts may be higher. Presentations with more silence or shorter output may be lower. The tables below are practical estimates for reading, while your actual bill is determined by Google. NTD conversion uses about NTD 30 to 33 per USD.
               </p>
 
-              <h3>1-hour meeting workflow breakdown</h3>
+              <h3>1-hour meeting workflow breakdown (Flash-Lite transcription + Hydrogen analysis)</h3>
               <p id="default-cost-caveat">
-                The example below uses "3.5 Flash-Lite transcription + 3.8 Flash analysis" with the 3.8 Flash standard rates listed through December 31, 2026. Actual results vary by speaking speed, language, number of speakers, meeting background, template length, output detail, cached input behavior, and Google's latest pricing.
+                The example below uses "3.5 Flash-Lite transcription + Gemini 4 Hydrogen analysis" to illustrate token-billed pricing. Actual results vary by speaking speed, language, number of speakers, meeting background, template length, output detail, thinking token usage, cached input behavior, and Google's latest pricing.
               </p>
               <div class="table-wrap" role="region" aria-describedby="default-cost-caveat" aria-label="Trace sample workflow cost estimate" tabindex="0">
                 <table class="cost-table">
@@ -318,22 +344,22 @@
                       <td>About USD 0.045 (NTD 1.4-1.5)</td>
                     </tr>
                     <tr>
-                      <td>Meeting-note analysis</td>
+                      <td>Meeting-note analysis (Hydrogen)</td>
                       <td>About 20,000 input / 6,000 output tokens</td>
-                      <td>Turns transcript, background, template, and analysis instructions into decisions, risks, action items, and formal notes.</td>
-                      <td>About USD 0.038 (NTD 1.1-1.2)</td>
+                      <td>Turns transcript, background, template, and analysis instructions into decisions, risks, action items, and formal notes (incl. thinking tokens).</td>
+                      <td>About USD 0.075 (NTD 2.3-2.5)</td>
                     </tr>
                     <tr>
                       <td><strong>Basic total</strong></td>
                       <td>1-hour meeting</td>
-                      <td>3.5 Flash-Lite transcription + 3.8 Flash analysis, including cached audio input.</td>
-                      <td><strong>About USD 0.122 (NTD 3.7-4.0)</strong></td>
+                      <td>3.5 Flash-Lite transcription + Gemini 4 Hydrogen analysis, including cached audio input.</td>
+                      <td><strong>About USD 0.159 (NTD 4.8-5.2)</strong></td>
                     </tr>
                   </tbody>
                 </table>
               </div>
 
-              <h3>Cost examples by audio length</h3>
+              <h3>Cost examples by audio length (Flash-Lite transcription + Hydrogen analysis)</h3>
               <div class="table-wrap" role="region" aria-label="Trace cost examples by audio length" tabindex="0">
                 <table class="cost-table">
                   <caption>Sample workflow estimates, including cached audio input and conservative no-cache upper bounds</caption>
@@ -351,22 +377,22 @@
                       <td>30 minutes</td>
                       <td>Short-audio flow</td>
                       <td>9,000 transcript output; 11,000 / 3,000 analysis tokens</td>
-                      <td>About USD 0.060 (NTD 1.8-2.0)</td>
-                      <td>About USD 0.060 (NTD 1.8-2.0)</td>
+                      <td>About USD 0.079 (NTD 2.4-2.6)</td>
+                      <td>About USD 0.079 (NTD 2.4-2.6)</td>
                     </tr>
                     <tr>
                       <td>60 minutes</td>
                       <td>Standard long-audio flow</td>
                       <td>18,000 transcript output; 20,000 / 6,000 analysis tokens</td>
-                      <td>About USD 0.122 (NTD 3.7-4.0)</td>
-                      <td>About USD 0.153 (NTD 4.6-5.0)</td>
+                      <td>About USD 0.159 (NTD 4.8-5.2)</td>
+                      <td>About USD 0.190 (NTD 5.7-6.3)</td>
                     </tr>
                     <tr>
                       <td>120 minutes</td>
                       <td>Longer-audio flow</td>
                       <td>36,000 transcript output; 38,000 / 12,000 analysis tokens</td>
-                      <td>About USD 0.242 (NTD 7.3-8.0)</td>
-                      <td>About USD 0.304 (NTD 9.1-10.0)</td>
+                      <td>About USD 0.315 (NTD 9.5-10.4)</td>
+                      <td>About USD 0.378 (NTD 11.3-12.5)</td>
                     </tr>
                   </tbody>
                 </table>
@@ -392,22 +418,28 @@
                       <td>Lowest cost, good for general short meetings or first drafts. Analysis is more conservative.</td>
                     </tr>
                     <tr>
-                      <td>Sample combination</td>
-                      <td>3.5 Flash-Lite transcription, 3.8 Flash analysis</td>
-                      <td>About USD 0.122 (NTD 3.7-4.0)</td>
-                      <td>Keeps transcription low-cost while using a stronger model for meeting-note organization.</td>
+                      <td>Flash-Lite transcription + Hydrogen notes</td>
+                      <td>Transcription uses <code>gemini-3.5-flash-lite</code>; notes use <code>gemini-4-hydrogen</code></td>
+                      <td>About USD 0.159 (NTD 4.8-5.2)</td>
+                      <td>Keeps transcription low-cost while using the standard Gemini 4 model for meeting notes.</td>
                     </tr>
                     <tr>
-                      <td>Recommended combination</td>
+                      <td>Transcribe transcription + Flash-Lite notes</td>
                       <td>Transcription uses <code>gemini-3.5-transcribe</code> (billed per minute); notes use <code>gemini-3.5-flash-lite</code></td>
                       <td>About USD 0.321 (NTD 9.6-10.6)</td>
                       <td>Keeps speaker labels and locatable timestamps while notes use the low-cost model.</td>
                     </tr>
                     <tr>
-                      <td>3.5 Transcribe transcription + 3.8 Flash analysis</td>
-                      <td>Transcription uses <code>gemini-3.5-transcribe</code> (billed per minute); analysis uses <code>gemini-3.8-flash</code></td>
-                      <td>About USD 0.338 (NTD 10.1-11.2)</td>
-                      <td>Highest cost, in exchange for speaker labels and locatable timestamps.</td>
+                      <td>Default recommended (Transcribe + Hydrogen)</td>
+                      <td>Transcription uses <code>gemini-3.5-transcribe</code> (billed per minute); notes use <code>gemini-4-hydrogen</code></td>
+                      <td>About USD 0.375 (NTD 11.3-12.4)</td>
+                      <td>Balances seekable timestamps, speaker labels, and higher-quality notes; both models offer a free tier.</td>
+                    </tr>
+                    <tr>
+                      <td>Deep analysis (Transcribe + Neon)</td>
+                      <td>Transcription uses <code>gemini-3.5-transcribe</code> (billed per minute); deep notes use <code>gemini-4-neon</code></td>
+                      <td>About USD 0.450 (NTD 13.5-14.9)</td>
+                      <td>Deepest analysis for complex meetings. Neon has no free tier and requires a paid Gemini project.</td>
                     </tr>
                   </tbody>
                 </table>
@@ -418,7 +450,7 @@
             <ul>
               <li><a href="https://ai.google.dev/gemini-api/docs/models/gemini-3.5-flash-lite" rel="noreferrer">Gemini 3.5 Flash-Lite model documentation</a></li>
               <li><a href="https://ai.google.dev/gemini-api/docs/models/gemini-3.5-transcribe" rel="noreferrer">Gemini 3.5 Transcribe model documentation</a></li>
-              <li><a href="https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash" rel="noreferrer">Gemini 3.8 Flash model documentation</a></li>
+              <li><a href="https://ai.google.dev/gemini-api/docs/models" rel="noreferrer">Gemini models overview (including Gemini 4 Hydrogen and Neon)</a></li>
               <li><a href="https://ai.google.dev/gemini-api/docs/pricing" rel="noreferrer">Gemini API pricing</a></li>
               <li><a href="https://ai.google.dev/gemini-api/docs/tokens" rel="noreferrer">Gemini token counting</a></li>
               <li><a href="https://ai.google.dev/gemini-api/docs/audio" rel="noreferrer">Gemini audio understanding</a></li>

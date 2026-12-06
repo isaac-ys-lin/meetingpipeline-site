@@ -52,10 +52,20 @@ require_regex() {
 require_no_regex() {
   local file="$1"
   local pattern="$2"
-  if rg -n -- "$pattern" "$file" >/dev/null; then
+  if rg -U -n -- "$pattern" "$file" >/dev/null; then
     echo "Forbidden content in $file: $pattern" >&2
     exit 1
   fi
+}
+
+require_jq() {
+  local file="$1"
+  local expr="$2"
+  local label="$3"
+  jq -e "$expr" "$file" >/dev/null || {
+    echo "Failed JSON check ($label) in $file" >&2
+    exit 1
+  }
 }
 
 require_absent() {
@@ -146,39 +156,70 @@ for file in "${required_files[@]}"; do
   require_match "$file" 'rel="apple-touch-icon"'
 done
 require_file "model-catalog.json"
-require_match "model-catalog.json" '"updatedAt": "2026-09-03"'
-require_match "model-catalog.json" '"schemaVersion": 2'
-require_count "model-catalog.json" '"settingsHint":' 4
-require_count "model-catalog.json" '"settingsHintEn":' 4
-require_regex "model-catalog.json" '(?s)"id": "gemini-transcribe".*?"modelID": "gemini-3\.5-transcribe".*?"transcriptionTransport": "nativeTranscribe"'
-require_no_regex "model-catalog.json" '(?s)"kind": "transcription".*?"modelID": "gemini-3\.8-flash"'
-require_regex "model-catalog.json" '(?s)"id": "gemini-pro-analysis".*?"modelID": "gemini-3\.8-flash".*?"thinkingLevel": "low"'
-require_count "model-catalog.json" '"thinkingLevel": "low"' 1
+require_jq "model-catalog.json" '
+  .schemaVersion == 2
+  and .updatedAt == "2026-09-03"
+  and (.models | length) == 4
+  and (.models | all(.settingsHint | type == "string" and length > 0))
+  and (.models | all(.settingsHintEn | type == "string" and length > 0))
+  and (.models | any(.id == "gemini-flash" and .kind == "transcription" and .modelID == "gemini-3.5-flash-lite" and .recommended == true and .capabilities.transcriptionTransport == "generateContent"))
+  and (.models | any(.id == "gemini-transcribe" and .kind == "transcription" and .modelID == "gemini-3.5-transcribe" and .recommended == false and .capabilities.transcriptionTransport == "nativeTranscribe"))
+  and (.models | any(.id == "gemini-flash-analysis" and .kind == "analysis" and .modelID == "gemini-3.5-flash-lite" and .recommended == false and .thinkingLevel == null))
+  and (.models | any(.id == "gemini-pro-analysis" and .kind == "analysis" and .modelID == "gemini-3.8-flash" and .recommended == true and .thinkingLevel == "low" and .fallbackModelIDs == ["gemini-3.5-flash-lite"]))
+  and (.models | map(select(.kind == "transcription" and .modelID == "gemini-3.8-flash")) | length == 0)
+  and (.models | map(select(.thinkingLevel == "low")) | length == 1)
+' "frozen v1 catalog (4 entries)"
 
-# The public cost explainer must track the remote catalog and its dated pricing
+require_file "model-catalog-v2.json"
+require_jq "model-catalog-v2.json" '
+  .schemaVersion == 2
+  and .updatedAt == "2026-12-06"
+  and (.models | length) == 5
+  and (.models | all(.pricing == null))
+  and (.models | all(.status == "stable"))
+  and (.models | all(.settingsHint | type == "string" and length > 0))
+  and (.models | all(.settingsHintEn | type == "string" and length > 0))
+  and (.models[0] | .id == "gemini-transcribe" and .kind == "transcription" and .label == "Gemini 3.5 Transcribe" and .modelID == "gemini-3.5-transcribe" and .recommended == true and .capabilities.transcriptionTransport == "nativeTranscribe" and .thinkingLevel == null)
+  and (.models[1] | .id == "gemini-flash" and .kind == "transcription" and .label == "Gemini 3.5 Flash-Lite" and .modelID == "gemini-3.5-flash-lite" and .recommended == false and .capabilities.transcriptionTransport == "generateContent" and .thinkingLevel == null)
+  and (.models[2] | .id == "gemini-flash-analysis" and .kind == "analysis" and .label == "Gemini 3.5 Flash-Lite" and .modelID == "gemini-3.5-flash-lite" and .fallbackModelIDs == [] and .recommended == false and .thinkingLevel == null)
+  and (.models[3] | .id == "gemini-pro-analysis" and .kind == "analysis" and .label == "Gemini 4 Hydrogen" and .modelID == "gemini-4-hydrogen" and .fallbackModelIDs == ["gemini-3.5-flash-lite"] and .recommended == true and .thinkingLevel == "low")
+  and (.models[4] | .id == "gemini-deep-analysis" and .kind == "analysis" and .label == "Gemini 4 Neon" and .modelID == "gemini-4-neon" and .fallbackModelIDs == ["gemini-4-hydrogen", "gemini-3.5-flash-lite"] and .recommended == false and .thinkingLevel == "medium")
+' "v2 catalog (5 entries)"
+
+# The public cost explainer must track the v2 catalog and its dated pricing
 # assumptions. Keep both languages numerically identical so a copy-only update
 # cannot silently leave one set of estimates stale.
 for file in "models/index.html" "en/models/index.html"; do
   require_match "$file" 'gemini-3.5-flash-lite'
-  require_match "$file" 'gemini-3.8-flash'
+  require_match "$file" 'gemini-3.5-transcribe'
+  require_match "$file" 'gemini-4-hydrogen'
+  require_match "$file" 'gemini-4-neon'
   require_match "$file" 'USD 0.30 / 1M'
   require_match "$file" 'USD 0.03 / 1M'
   require_match "$file" 'USD 2.50 / 1M'
-  require_match "$file" 'USD 0.75 / 1M'
+  require_match "$file" 'USD 1.50 / 1M'
   require_match "$file" 'USD 0.075 / 1M'
-  require_match "$file" 'USD 3.75 / 1M'
-  require_match "$file" 'USD 0.060'
-  require_match "$file" 'USD 0.122'
-  require_match "$file" 'USD 0.153'
-  require_match "$file" 'USD 0.242'
-  require_match "$file" 'USD 0.304'
-  require_match "$file" 'USD 0.338'
-  require_match "$file" 'gemini-3.5-transcribe'
-  require_match "$file" 'USD 0.023'
-  require_no_regex "$file" 'gemini-3\.1-flash-lite|gemini-3\.5-flash([^_-]|$)'
+  require_match "$file" 'USD 7.50 / 1M'
+  require_match "$file" 'USD 3.00 / 1M'
+  require_match "$file" 'USD 0.15 / 1M'
+  require_match "$file" 'USD 15.00 / 1M'
+  require_match "$file" 'USD 0.075'
+  require_match "$file" 'USD 0.105'
+  require_match "$file" 'USD 0.150'
+  require_match "$file" 'USD 0.159'
+  require_match "$file" 'USD 0.189'
+  require_match "$file" 'USD 0.321'
+  require_match "$file" 'USD 0.375'
+  require_match "$file" 'USD 0.450'
+  require_match "$file" 'USD 0.747'
+  require_no_regex "$file" 'gemini-3\.1-flash-lite|gemini-3\.5-flash([^_-]|$)|gemini-3\.8-flash|事實檢核成本|Fact-checking cost'
 done
-require_match "models/index.html" '最後更新：2026 年 9 月 3 日'
-require_match "en/models/index.html" 'Last updated: September 3, 2026'
+require_match "models/index.html" '最後更新：2026 年 12 月 6 日'
+require_match "en/models/index.html" 'Last updated: December 6, 2026'
+require_match "privacy/index.html" '最後更新：2026 年 12 月 6 日'
+require_match "privacy/index.html" '在 Trace 1.5 及以上版本用於轉錄、內容整理與分析（Trace 1.4 與先前版本亦用於選用事實檢核）'
+require_match "en/privacy/index.html" 'Last updated: December 6, 2026'
+require_match "en/privacy/index.html" 'in Trace 1.5 and later, for transcription, organization, and analysis (Trace 1.4 and earlier also used Gemini for optional fact-checking)'
 
 for file in "gemini-api-key/index.html" "en/gemini-api-key/index.html"; do
   require_match "$file" 'href="../models/"'
@@ -229,9 +270,9 @@ for file in "privacy/index.html" "en/privacy/index.html"; do
 done
 for file in "models/index.html" "en/models/index.html"; do
   require_match "$file" 'id="free-tier"'
-  require_count "$file" 'class="bar-row"' 11
+  require_count "$file" 'class="bar-row"' 12
   require_match "$file" '<details class="method-details" id="method">'
-  require_count "$file" 'class="model-card"' 3
+  require_count "$file" 'class="model-card"' 4
 done
 for file in "gemini-api-key/index.html" "en/gemini-api-key/index.html" "index.html" "en/index.html"; do
   require_match "$file" 'models/#free-tier"'
