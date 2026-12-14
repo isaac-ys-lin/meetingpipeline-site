@@ -43,7 +43,7 @@
         </header>
         <main id="main-content">
           <article class="content">
-            <p class="eyebrow">Last updated: October 8, 2026</p>
+            <p class="eyebrow">Last updated: December 14, 2026</p>
             <h1>Trace Support.</h1>
             <p class="lede">
               If transcription or analysis fails, first check your Gemini API key, project quota, audio format, and foreground processing state.
@@ -93,6 +93,15 @@
               </a>
             </nav>
 
+            <h2 id="whats-new-1-5">What changed in 1.5</h2>
+            <ul>
+              <li><strong>Transcript first:</strong> when transcription finishes, Trace shows the transcript with speaker labels. Create meeting notes, decisions and tasks with one tap on the result page, or turn automatic summaries on in Settings.</li>
+              <li><strong>Edit recordings:</strong> on a recording, tap Trim Recording to cut parts, split, remove silence at the start and end, and preview. The original stays, and the edit is saved as a new copy.</li>
+              <li><strong>Bluetooth headsets:</strong> Trace no longer records through a Bluetooth headset microphone; it uses the iPhone microphone. Connecting or removing a Bluetooth headset during a recording does not switch the input to the headset.</li>
+              <li><strong>Notifications:</strong> when processing stops and needs your decision while Trace is not in front, you get a “Trace needs your attention” notification. Open Trace and use the buttons on the Home card.</li>
+              <li><strong>Fact-checking:</strong> removed in 1.5.</li>
+            </ul>
+
             <h2>Before contacting support</h2>
             <p>Please confirm:</p>
             <ul>
@@ -108,11 +117,11 @@
 
             <h2 id="apple-watch">Apple Watch recording</h2>
             <p>
-              Trace can record locally on Apple Watch. When you finish, the recording transfers to its paired iPhone and appears in the Recording Inbox the next time Trace is active; the watch keeps its copy until the iPhone confirms durable receipt. If it has not appeared, confirm that both devices remain paired, unlocked, and connected, then open Trace on iPhone.
+              Trace can record locally on Apple Watch. From 1.5, the watch sends the recording to its paired iPhone in parts while you record and resends parts that did not arrive; it appears in Recordings the next time Trace is active. The watch keeps its copy until the iPhone confirms durable receipt. Tapping Trace on the watch face opens the app by default; to start recording with one tap, turn that on in Trace Settings. If it has not appeared, confirm that both devices remain paired, unlocked, and connected, then open Trace on iPhone.
             </p>
 
             <h2 id="failed-job">Which button after a failed run?</h2>
-            <p>The failure card on Home shows different buttons depending on what happened; this describes version 1.3.8. Saved segments are kept, and only Return to preparation discards this run’s result.</p>
+            <p>The failure card on Home shows different buttons depending on what happened; this describes version 1.5. Saved segments are kept, and only Return to preparation discards this run’s result.</p>
             <ul>
               <li><strong>Try again</strong>: Google rejected the request (for example HTTP 400), so it did not process the audio and the rejected request is not billed. It resends only unfinished segments, each up to 3 times per round.</li>
               <li><strong>Retranscribe unfinished segments</strong>: the last request was interrupted or its outcome is unknown, Google responded but the result was not saved, or this round’s retries are used up. Before sending, Trace lists the time ranges it will resend; if Google did process the earlier request, this adds API usage again.</li>

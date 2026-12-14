@@ -260,8 +260,8 @@ require_file "404.html"
 for locale in zh-Hant en-US; do
   require_png "assets/gemini-api-key/04-trace-settings-${locale}.png"
 done
-require_match "gemini-api-key/index.html" '04-trace-settings-zh-Hant.png?v=20260928'
-require_match "en/gemini-api-key/index.html" '04-trace-settings-en-US.png?v=20260928'
+require_match "gemini-api-key/index.html" '04-trace-settings-zh-Hant.png?v=20261214'
+require_match "en/gemini-api-key/index.html" '04-trace-settings-en-US.png?v=20261214'
 for file in "support/index.html" "en/support/index.html"; do
   require_match "$file" 'id="symptoms"'
   require_match "$file" 'id="apple-watch"'
