@@ -225,10 +225,10 @@ for file in "gemini-api-key/index.html" "en/gemini-api-key/index.html"; do
   require_match "$file" 'href="../models/"'
   require_no_regex "$file" 'gemini-3\.1-flash-lite|1 到 2 小時|1 to 2 hours'
 done
-require_match "gemini-api-key/index.html" '最後更新：2026 年 12 月 6 日'
+require_match "gemini-api-key/index.html" '最後更新：2026 年 12 月 14 日'
 require_match "gemini-api-key/index.html" '在 Trace 1.5 及以上版本，為了完成轉錄、會議紀錄整理與分析（Trace 1.4 與先前版本亦包含選用事實檢核）'
 require_match "gemini-api-key/index.html" '使用 Gemini 3.5 Transcribe 時，會議背景用於後續分析'
-require_match "en/gemini-api-key/index.html" 'Last updated: December 6, 2026'
+require_match "en/gemini-api-key/index.html" 'Last updated: December 14, 2026'
 require_match "en/gemini-api-key/index.html" 'In Trace 1.5 and later, to complete transcription, meeting-note generation, and analysis (Trace 1.4 and earlier also included optional fact-checking)'
 require_match "en/gemini-api-key/index.html" 'with Gemini 3.5 Transcribe, meeting background informs the later analysis'
 require_match "README.md" '/model-catalog-v2.json'
