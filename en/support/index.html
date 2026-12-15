@@ -43,7 +43,7 @@
         </header>
         <main id="main-content">
           <article class="content">
-            <p class="eyebrow">Last updated: December 14, 2026</p>
+            <p class="eyebrow">Last updated: December 15, 2026</p>
             <h1>Trace Support.</h1>
             <p class="lede">
               If transcription or analysis fails, first check your Gemini API key, project quota, audio format, and foreground processing state.
@@ -97,6 +97,8 @@
             <ul>
               <li><strong>Transcript first:</strong> when transcription finishes, Trace shows the transcript with speaker labels. Create meeting notes, decisions and tasks with one tap on the result page, or turn automatic summaries on in Settings.</li>
               <li><strong>Edit recordings:</strong> on a recording, tap Trim Recording to cut parts, split, remove silence at the start and end, and preview. The original stays, and the edit is saved as a new copy.</li>
+              <li><strong>Select All and batch export:</strong> in Results, tap Select, then Select All or pick meetings one by one, and tap Export. Trace packs the selected results into one ZIP with a folder per meeting holding the report, the full transcript and the audio, ready to AirDrop to a Mac or save to Files. Keep Trace open while it exports. The Recordings list also has Select All in its selection mode.</li>
+              <li><strong>Stops wait for you:</strong> if iOS ends background processing, or you tap Stop on the Live Activity, Trace does not send anything new to Gemini on its own. Open Trace and tap Continue to carry on.</li>
               <li><strong>Bluetooth headsets:</strong> Trace no longer uses Bluetooth headset microphones for recording. When using the built-in microphone, keep the device close to the speakers.</li>
               <li><strong>Notifications:</strong> with notifications allowed, when processing stops and needs your decision while Trace is not in front, you get a “Trace needs your attention” notification. Open Trace and use the buttons on the Home card.</li>
               <li><strong>Fact-checking:</strong> removed in 1.5.</li>
@@ -133,6 +135,7 @@
 
             <h2 id="share-recordings">Move recordings to a computer</h2>
             <p>Open Import → Live Recording to reach the Recordings list, tap Select, choose the recordings, then tap Share N Selected to AirDrop them to a Mac or save them to Files. In 1.3.7 and earlier, share one at a time: open a recording and tap Share Audio.</p>
+            <p>To take finished results with their audio, open Results, tap Select, choose the meetings and tap Export. You get one ZIP with each meeting’s report, full transcript and audio (1.5 and later).</p>
 
             <h2 id="gemini-errors">Gemini API errors</h2>
             <p>Trace sends Gemini requests directly from your device to Google Gemini API using your own key. Use the app’s current job status to confirm what is saved, waiting or unfinished.</p>
