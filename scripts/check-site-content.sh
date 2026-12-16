@@ -135,6 +135,7 @@ for file in "${required_files[@]}"; do
 done
 
 require_file "styles.css"
+require_file "home-1.5.css"
 require_file "app-icon.png"
 require_file "brand-icon.png"
 # Pages load small icons derived from the synced 1024px masters with sips.
@@ -253,6 +254,17 @@ done
 for file in "index.html" "en/index.html"; do
   require_match "$file" 'class="store-link" href="https://apps.apple.com/app/id6767938270"'
   require_count "$file" 'class="feature"' 4
+  require_match "$file" 'href="#features-title"'
+  require_match "$file" 'href="./support/#whats-new-1-5"'
+  require_match "$file" 'href="./support/#share-recordings"'
+  require_match "$file" 'href="./support/#apple-watch"'
+  require_match "$file" '/home-1.5.css"'
+  locale=zh-Hant
+  if [[ "$file" == "en/index.html" ]]; then locale=en-US; fi
+  for shot in 02-edit.webp 04-summary.webp watch.png; do
+    require_file "assets/trace-1.5/$locale-$shot"
+    require_match "$file" "assets/trace-1.5/$locale-$shot"
+  done
 done
 require_match "index.html" 'iPhone、iPad 與 Apple Watch'
 require_match "en/index.html" 'iPhone, iPad, and Apple Watch'

@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Trace 音訊逐字稿：會議錄音整理成逐字稿、決策與待辦</title>
-    <meta name="description" content="Trace 是 iPhone、iPad 與 Apple Watch 的會議錄音 app，用你自備的 Gemini API key 把會議音檔整理成逐字稿、會議紀錄、決策、風險與待辦。免費下載，含 5 次成功產出結果。">
+    <meta name="description" content="Trace 1.5 讓你在 iPhone、iPad 與 Apple Watch 錄音。看即時波形、剪輯錄音，用自己的 Gemini API key 產生逐字稿與會議摘要，再一次匯出多場會議的報告、逐字稿和音檔。">
     <meta name="apple-itunes-app" content="app-id=6767938270">
     <link rel="canonical" href="https://isaac-ys-lin.github.io/meetingpipeline-site/">
     <link rel="alternate" hreflang="zh-Hant" href="https://isaac-ys-lin.github.io/meetingpipeline-site/">
@@ -14,7 +14,7 @@
     <meta property="og:site_name" content="Trace">
     <meta property="og:locale" content="zh_TW">
     <meta property="og:title" content="Trace 音訊逐字稿：會議錄音整理成逐字稿、決策與待辦">
-    <meta property="og:description" content="Trace 是 iPhone、iPad 與 Apple Watch 的會議錄音 app，用你自備的 Gemini API key 把會議音檔整理成逐字稿、會議紀錄、決策、風險與待辦。免費下載，含 5 次成功產出結果。">
+    <meta property="og:description" content="Trace 1.5 讓你在 iPhone、iPad 與 Apple Watch 錄音。看即時波形、剪輯錄音，用自己的 Gemini API key 產生逐字稿與會議摘要，再一次匯出多場會議的報告、逐字稿和音檔。">
     <meta property="og:url" content="https://isaac-ys-lin.github.io/meetingpipeline-site/">
     <meta property="og:image" content="https://isaac-ys-lin.github.io/meetingpipeline-site/assets/og/trace-og-zh-Hant-20260928.png">
     <meta property="og:image:width" content="1200">
@@ -23,6 +23,7 @@
     <link rel="icon" href="./favicon-64.png" type="image/png" sizes="64x64">
     <link rel="apple-touch-icon" href="./apple-touch-icon-180.png">
     <link rel="stylesheet" href="./styles.css?v=20260928-trace-app-type">
+    <link rel="stylesheet" href="./home-1.5.css">
   </head>
   <body>
     <a class="skip-link" href="#main-content">跳到主要內容</a>
@@ -45,17 +46,60 @@
           <section class="intro" aria-labelledby="page-title">
             <div class="trace-rail">
               <h1 id="page-title" aria-label="Trace Audio Notes &amp; Insights"><span class="brand-lockup"><span class="brand-signature">Trace</span><span class="brand-descriptor"> Audio Notes &amp; Insights</span></span></h1>
-              <p class="lede">
-                Trace 是 iPhone、iPad 與 Apple Watch 的會議錄音 app。直接錄音或匯入會議音檔，再用你自備的 Gemini API key 整理成逐字稿、會議紀錄、決策、風險與待辦。
-              </p>
+              <p class="tagline"><span class="word-unit">錄下討論，</span><span class="word-unit">整理出決策與待辦。</span></p>
+              <p class="lede">在 iPhone、iPad 與 Apple Watch 上錄音，或匯入音檔。用自己的 Gemini API key 產生標出講者的逐字稿，再按一下就能整理成會議摘要。</p>
               <p class="store-row">
                 <a class="store-link" href="https://apps.apple.com/app/id6767938270">在 App Store 下載</a>
-                <span class="store-note">免費下載，含 5 次成功產出會議結果；之後可一次買斷解鎖。</span>
+                <a class="release-link" href="#features-title">1.5 新功能 <span aria-hidden="true">↓</span></a>
               </p>
+              <p class="store-note">免費下載，成功產出 5 次會議結果後，可一次買斷。</p>
+            </div>
+            <div class="product-shots">
+              <img src="./assets/trace-1.5/zh-Hant-02-edit.webp" width="660" height="1434" alt="在錄音波形上分割片段、試聽並去除靜音">
+              <img src="./assets/trace-1.5/zh-Hant-04-summary.webp" width="660" height="1434" alt="產品規劃會議摘要，列出結論、待辦和風險">
+            </div>
+          </section>
+
+          <section class="features" aria-labelledby="features-title">
+            <div class="release-heading">
+              <h2 id="features-title">Trace 1.5 新功能</h2>
+              <a href="./support/#whats-new-1-5">查看更新說明 <span aria-hidden="true">→</span></a>
+            </div>
+            <div class="feature-grid">
+              <div class="feature">
+                <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10v4m4-8v12m4-15v18m4-13v8m4-11v14m4-9v4"/></svg>
+                <h3>看即時波形，標記重點</h3>
+                <p>錄音時，波形會隨聲音起伏。聽到重要決定，直接在鎖定畫面加書籤，會後點一下就能跳回那一刻。</p>
+              </div>
+              <div class="feature">
+                <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 8l13 13M8 16 21 3M5.5 3a3 3 0 1 0 0 6 3 3 0 1 0 0-6Zm0 12a3 3 0 1 0 0 6 3 3 0 1 0 0-6Z"/></svg>
+                <h3>剪輯錄音，保留原檔</h3>
+                <p>拖曳波形選取片段，分割錄音或去除頭尾靜音。先試聽，滿意再另存副本，原始錄音會留著。</p>
+              </div>
+              <div class="feature">
+                <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11a9 9 0 1 1 2 7M3 5v6h6m3-4v5l3 2"/></svg>
+                <h3>長錄音分段處理</h3>
+                <p>從「檔案」或「語音備忘錄」選取多個音檔，合成一場會議轉錄。處理長錄音時，建議讓 Trace 保持開啟。若中斷，已完成的段落會保留，回到首頁就能查看進度。</p>
+              </div>
+              <div class="feature">
+                <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V5a2 2 0 0 1 2-2h5l3 3h6a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7Zm9 3v7m-3-3 3 3 3-3"/></svg>
+                <h3>多場會議，一次匯出</h3>
+                <p>在「結果」勾選多場會議或按「全選」，批次匯出一個 ZIP。每場會議各有一個資料夾，放著報告、完整逐字稿與音檔。單份報告也能匯出成 Markdown、HTML 或 PDF。</p>
+                <a href="./support/#share-recordings">查看匯出內容與限制</a>
+              </div>
+            </div>
+            <div class="watch-recording">
+              <img loading="lazy" src="./assets/trace-1.5/zh-Hant-watch.png" width="416" height="496" alt="Apple Watch 錄音畫面，可暫停、停止或加上書籤">
+              <div>
+                <h3>Apple Watch 邊錄邊傳</h3>
+                <p>手錶和 iPhone 連線時，長錄音可以分段傳回手機。點錶面上的 Trace 預設會開啟 App，想直接錄音，可以在設定開啟「錶面一按即錄」。</p>
+                <a href="./support/#apple-watch">查看手錶錄音與傳送方式</a>
+              </div>
             </div>
           </section>
 
           <section class="promo-video" aria-label="宣傳影片">
+            <h2>27 秒認識 Trace</h2>
             <video controls playsinline preload="auto" poster="./assets/video/trace-launch-zh-Hant-20260928-product.jpg" width="1920" height="1080" aria-describedby="promo-video-description">
               <source src="./assets/video/trace-launch-zh-Hant-20260928-web.mp4" type="video/mp4">
               <p>你的瀏覽器無法播放影片，可以<a href="./assets/video/trace-launch-zh-Hant-20260928-web.mp4">直接下載 MP4</a>。</p>
@@ -63,26 +107,7 @@
             <p id="promo-video-description" class="visually-hidden">Trace 27 秒介紹：用 Apple Watch 錄音、把多個音檔合成一場會議、整理決策風險與待辦、分享報告，以及 API key 只存在 iOS 鑰匙圈。影片含背景音樂，沒有旁白。</p>
           </section>
 
-          <section class="features" aria-labelledby="features-title">
-            <h2 id="features-title">Trace 能做什麼</h2>
-            <div class="feature-grid">
-              <div class="feature">
-                <h3>隨處開錄</h3>
-                <p>在 App 內錄音、從「檔案」一次匯入多個音檔，或從「語音備忘錄」分享。Apple Watch 也能直接錄，連線可用時會在錄音期間分段傳回 iPhone。</p>
-              </div>
-              <div class="feature">
-                <h3>為長會議設計</h3>
-                <p>音訊分段處理，進度與重試狀態清楚可見，中斷時保留未完成的工作。處理長音訊時，建議讓 Trace 保持在前景。</p>
-              </div>
-              <div class="feature">
-                <h3>重點直接可用</h3>
-                <p>先產生標出講者的逐字稿，再按一下整理成會議紀錄、決策、風險、待辦與結構化摘要。服務未回傳時間時，會清楚標示本機推估的時間。</p>
-              </div>
-              <div class="feature">
-                <h3>報告交給團隊</h3>
-                <p>錄音可以剪輯、分割與去除靜音，原檔保留。結果可輸出 Markdown、HTML 或 PDF 報告，透過 Mail、「檔案」、AirDrop 與其他相容 App 分享。</p>
-              </div>
-            </div>
+          <section aria-labelledby="privacy-summary">
             <h2 id="privacy-summary">你的資料與費用</h2>
             <p>API key 只存在 iOS 鑰匙圈。Trace 不需要帳號、不追蹤你，也沒有內建雲端同步；選取的音檔與文字只會為了轉錄與整理送到 Google Gemini，詳見<a href="./privacy/">隱私政策</a>。</p>
             <p>Gemini API 用量不含在購買中：在 Google 免費額度內不收費，超過額度或開通付費後才依你的 Google 專案計費，詳見<a href="./models/#free-tier">免費 API key 重點</a>。</p>
