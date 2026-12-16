@@ -252,13 +252,13 @@ for locale in zh-Hant en-US; do
   require_png "assets/og/trace-og-${locale}-20260928.png"
 done
 for file in "index.html" "en/index.html"; do
-  require_match "$file" 'class="store-link" href="https://apps.apple.com/app/id6767938270"'
+  require_count "$file" 'class="store-link" href="https://apps.apple.com/app/id6767938270"' 3
   require_count "$file" 'class="feature"' 4
   require_match "$file" 'href="#features-title"'
   require_match "$file" 'href="./support/#whats-new-1-5"'
   require_match "$file" 'href="./support/#share-recordings"'
   require_match "$file" 'href="./support/#apple-watch"'
-  require_match "$file" '/home-1.5.css"'
+  require_match "$file" '/home-1.5.css?v=20261216-film"'
   locale=zh-Hant
   if [[ "$file" == "en/index.html" ]]; then locale=en-US; fi
   for shot in 02-edit.webp 04-summary.webp watch.png; do
@@ -304,23 +304,27 @@ require_match "404.html" "href=\"/meetingpipeline-site/styles.css?v=${CSS_VERSIO
 # Homepage promo videos: dated filenames act as the cache key, so a re-render
 # must ship under a new name instead of overwriting a published file.
 for locale in zh-Hant en-US; do
-  require_file "assets/video/trace-launch-${locale}-20260928-web.mp4"
-  require_file "assets/video/trace-launch-${locale}-20260928-product.jpg"
+  require_file "assets/video/trace-launch-${locale}-20261216-web.mp4"
+  require_file "assets/video/trace-launch-${locale}-20261216-product.jpg"
 done
-require_match "index.html" 'src="./assets/video/trace-launch-zh-Hant-20260928-web.mp4"'
-require_match "index.html" 'poster="./assets/video/trace-launch-zh-Hant-20260928-product.jpg"'
-require_match "en/index.html" 'src="../assets/video/trace-launch-en-US-20260928-web.mp4"'
-require_match "en/index.html" 'poster="../assets/video/trace-launch-en-US-20260928-product.jpg"'
+require_match "index.html" 'src="./assets/video/trace-launch-zh-Hant-20261216-web.mp4"'
+require_match "index.html" 'poster="./assets/video/trace-launch-zh-Hant-20261216-product.jpg"'
+require_match "en/index.html" 'src="../assets/video/trace-launch-en-US-20261216-web.mp4"'
+require_match "en/index.html" 'poster="../assets/video/trace-launch-en-US-20261216-product.jpg"'
 for file in "index.html" "en/index.html"; do
-  require_match "$file" '<video controls playsinline preload="auto"'
+  require_match "$file" '<video controls playsinline preload="none"'
   require_no_regex "$file" '<video[^>]*autoplay'
 done
 
 for file in "${required_files[@]}"; do
   brand_lockup_count=2
   if [[ "$file" == "index.html" || "$file" == "en/index.html" ]]; then
-    brand_lockup_count=3
-    require_match "$file" 'id="page-title" aria-label="Trace Audio Notes &amp; Insights"'
+    require_count "$file" '<h1 id="page-title">' 1
+    require_match "$file" 'href="#film"'
+    require_match "$file" 'id="film" aria-labelledby="film-title"'
+    require_match "$file" 'id="promo-video-description"'
+    require_regex "$file" '(?s)class="intro".*class="promo-video".*class="features"'
+    require_no_regex "$file" '<script'
   fi
   require_match "$file" 'aria-label="Trace Audio Notes &amp; Insights home"'
   require_count "$file" 'class="brand-signature"' "$brand_lockup_count"

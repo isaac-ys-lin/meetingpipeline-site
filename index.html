@@ -23,7 +23,7 @@
     <link rel="icon" href="./favicon-64.png" type="image/png" sizes="64x64">
     <link rel="apple-touch-icon" href="./apple-touch-icon-180.png">
     <link rel="stylesheet" href="./styles.css?v=20260928-trace-app-type">
-    <link rel="stylesheet" href="./home-1.5.css">
+    <link rel="stylesheet" href="./home-1.5.css?v=20261216-film">
   </head>
   <body>
     <a class="skip-link" href="#main-content">跳到主要內容</a>
@@ -45,18 +45,35 @@
         <main id="main-content">
           <section class="intro" aria-labelledby="page-title">
             <div class="trace-rail">
-              <h1 id="page-title" aria-label="Trace Audio Notes &amp; Insights"><span class="brand-lockup"><span class="brand-signature">Trace</span><span class="brand-descriptor"> Audio Notes &amp; Insights</span></span></h1>
-              <p class="tagline"><span class="word-unit">錄下討論，</span><span class="word-unit">整理出決策與待辦。</span></p>
-              <p class="lede">在 iPhone、iPad 與 Apple Watch 上錄音，或匯入音檔。用自己的 Gemini API key 產生標出講者的逐字稿，再按一下就能整理成會議摘要。</p>
+              <a class="version" href="#features-title"><svg class="signal" viewBox="0 0 98 36" width="98" height="36" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M2 16v4"/><path d="M7 14v8"/><path d="M12 11v14"/><path d="M17 14v8"/><path d="M22 7v22"/><path d="M27 3v30"/><path d="M32 11v14"/><path d="M37 8v20"/><path d="M42 13v10"/><path d="M47 16v4"/><path d="M52 14v8"/><path d="M57 11v14"/><path d="M62 6v24"/><path d="M67 11v14"/><path d="M72 15v6"/><path d="M77 13v10"/><path d="M82 10v16"/><path d="M87 14v8"/><path d="M92 16v4"/><path d="M97 17v2"/></svg>Trace 1.5 新功能 <span aria-hidden="true">↓</span></a>
+              <h1 id="page-title">專心開會，<span>剩下的交給 Trace。</span></h1>
+              <p class="lede">在 iPhone、iPad 與 Apple Watch 錄音，也能直接匯入音檔。用自己的 Gemini API 金鑰，把對話整理成標出講者的逐字稿、決策與待辦。</p>
               <p class="store-row">
                 <a class="store-link" href="https://apps.apple.com/app/id6767938270">在 App Store 下載</a>
-                <a class="release-link" href="#features-title">1.5 新功能 <span aria-hidden="true">↓</span></a>
+                <a class="film-link" href="#film"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="10"/><path fill="currentColor" stroke="none" d="M10 7.5v9l7-4.5z"/></svg>看 30 秒影片</a>
               </p>
-              <p class="store-note">免費下載，成功產出 5 次會議結果後，可一次買斷。</p>
+              <p class="store-note">前 5 次成功產出會議結果免費，之後可一次買斷。 <a href="#privacy-summary">Gemini API 用量另計</a></p>
             </div>
             <div class="product-shots">
               <img src="./assets/trace-1.5/zh-Hant-02-edit.webp" width="660" height="1434" alt="在錄音波形上分割片段、試聽並去除靜音">
               <img src="./assets/trace-1.5/zh-Hant-04-summary.webp" width="660" height="1434" alt="產品規劃會議摘要，列出結論、待辦和風險">
+            </div>
+          </section>
+
+          <section class="promo-video" id="film" aria-labelledby="film-title">
+            <h2 id="film-title">從錄音到待辦，30 秒看完</h2>
+            <video controls playsinline preload="none" poster="./assets/video/trace-launch-zh-Hant-20261216-product.jpg" width="1920" height="1080" aria-labelledby="film-title" aria-describedby="promo-video-description">
+              <source src="./assets/video/trace-launch-zh-Hant-20261216-web.mp4" type="video/mp4">
+              <p>你的瀏覽器無法播放影片，可以<a href="./assets/video/trace-launch-zh-Hant-20261216-web.mp4">直接下載 MP4</a>。</p>
+            </video>
+            <div class="film-footer">
+              <details>
+                <summary>影片文字版</summary>
+                <p id="promo-video-description">影片有配樂與提示音，沒有旁白。 每場會議，都有值得留下的重點。錄音時加個書籤，會後點一下就能重聽。也能從 Apple Watch 開始錄音。</p>
+                <p>分割、試聽，剪好的片段另存副本，原檔留著。用自己的 Gemini API 金鑰產生逐字稿，查看每位講者說了什麼。切到摘要，讀決定和待辦。選取多場會議，將報告、逐字稿和音檔匯出成一個 ZIP。</p>
+                <p>專心開會，剩下的交給 Trace。 前 5 次成功產出會議結果免費，之後可一次買斷。Gemini API 用量另計。</p>
+              </details>
+              <a class="store-link" href="https://apps.apple.com/app/id6767938270">在 App Store 下載</a>
             </div>
           </section>
 
@@ -98,19 +115,10 @@
             </div>
           </section>
 
-          <section class="promo-video" aria-label="宣傳影片">
-            <h2>27 秒認識 Trace</h2>
-            <video controls playsinline preload="auto" poster="./assets/video/trace-launch-zh-Hant-20260928-product.jpg" width="1920" height="1080" aria-describedby="promo-video-description">
-              <source src="./assets/video/trace-launch-zh-Hant-20260928-web.mp4" type="video/mp4">
-              <p>你的瀏覽器無法播放影片，可以<a href="./assets/video/trace-launch-zh-Hant-20260928-web.mp4">直接下載 MP4</a>。</p>
-            </video>
-            <p id="promo-video-description" class="visually-hidden">Trace 27 秒介紹：用 Apple Watch 錄音、把多個音檔合成一場會議、整理決策風險與待辦、分享報告，以及 API key 只存在 iOS 鑰匙圈。影片含背景音樂，沒有旁白。</p>
-          </section>
-
-          <section aria-labelledby="privacy-summary">
+          <section class="terms" aria-labelledby="privacy-summary">
             <h2 id="privacy-summary">你的資料與費用</h2>
-            <p>API key 只存在 iOS 鑰匙圈。Trace 不需要帳號、不追蹤你，也沒有內建雲端同步；選取的音檔與文字只會為了轉錄與整理送到 Google Gemini，詳見<a href="./privacy/">隱私政策</a>。</p>
-            <p>Gemini API 用量不含在購買中：在 Google 免費額度內不收費，超過額度或開通付費後才依你的 Google 專案計費，詳見<a href="./models/#free-tier">免費 API key 重點</a>。</p>
+            <p>Trace 不用註冊、不追蹤你，也沒有內建雲端同步。API 金鑰只存在 iOS 鑰匙圈。使用轉錄或整理功能時，選取的音檔與文字會送到 Google Gemini。<a href="./privacy/">閱讀隱私政策</a></p>
+            <p>買斷 Trace 的費用不含 Gemini API 用量。適用的免費額度和費率依你的 Google 專案與模型而定。<a href="./models/#free-tier">了解免費額度與計費方式</a></p>
           </section>
 
           <h2 class="link-grid-title">教學與說明</h2>
@@ -121,21 +129,26 @@
             </a>
             <a class="link-card" href="./models/">
               <strong>模型與成本</strong>
-              <span>說明 Trace 使用的 Gemini 模型、音訊 token 算法，以及長會議的 input / output 成本估算。</span>
-            </a>
-            <a class="link-card" href="./speaker-analysis/">
-              <strong>講者分析（舊版說明）</strong>
-              <span>舊版 Trace 曾在裝置上改善講者標籤；目前版本由 Gemini 轉錄時一併標出講者。</span>
+              <span>說明 Trace 使用的 Gemini 模型、音訊 token 算法，以及長會議的輸入與輸出成本估算。</span>
             </a>
             <a class="link-card" href="./privacy/">
               <strong>隱私政策</strong>
-              <span>說明音檔、逐字稿、Gemini API key、生成內容、本機儲存與 tracking 的處理方式。</span>
+              <span>說明音檔、逐字稿、Gemini API key、生成內容、本機儲存與追蹤的處理方式。</span>
             </a>
             <a class="link-card" href="./support/">
               <strong>支援</strong>
               <span>提供問題回報前檢查項目、教學入口與隱私摘要。</span>
             </a>
+            <a class="link-card" href="./speaker-analysis/">
+              <strong>講者分析（舊版說明）</strong>
+              <span>舊版 Trace 曾在裝置上改善講者標籤；目前版本由 Gemini 轉錄時一併標出講者。</span>
+            </a>
           </section>
+
+          <div class="get-trace">
+            <strong>下一場會議，試試 Trace。</strong>
+            <a class="store-link" href="https://apps.apple.com/app/id6767938270">在 App Store 下載</a>
+          </div>
         </main>
         <footer class="site-footer">
           <span class="footer-brand brand-lockup"><span class="brand-signature">Trace</span><span class="brand-descriptor"> Audio Notes &amp; Insights</span></span>

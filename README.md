@@ -18,7 +18,7 @@
 - 同步品牌資產時，直接從 App asset catalog 複製，並用 `shasum -a 256` 比對網站檔與 App source；兩邊 SHA-256 必須完全相同才算同步完成。
 - 不得依 PNG 自行描摹、重畫或產生替代 SVG。若未來取得正式 vector source，須另行驗收後才能取代。
 - 頁面實際載入的是由 1024px 原檔用 `sips -Z` 機械縮圖的衍生檔：`brand-icon-126.png`（頁首 42px 的 3 倍）、`favicon-64.png`、`apple-touch-icon-180.png`。原檔保持與 App 相同的 SHA-256，是唯一來源；同步原檔後要重新產生衍生檔。GitHub Pages 傳輸大檔很慢，頁面不直接引用 1024px 原檔。
-- 首頁影片以 H.264 CRF 30、`-tune stillimage`、AAC 64 kbps 輸出（約 400 kbps），讓慢速連線也能順播；重新輸出時換新檔名。
+- Trace 1.5 首頁使用 30 秒中英文影片，1920×1080、30 fps、H.264 CRF 26、AAC 96 kbps、faststart。預設只載入封面，保留系統播放器與可展開文字版。更新時換新日期檔名，保留仍可能被快取頁面引用的舊檔。
 - 網站維持原生靜態 HTML／CSS，不載入第三方 web font、第三方 JavaScript，也不加入手動 theme toggle；light／dark 只跟隨系統 `prefers-color-scheme`。
 
 ## Gemini API Key 教學頁

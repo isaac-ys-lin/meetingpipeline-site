@@ -23,7 +23,7 @@
     <link rel="icon" href="../favicon-64.png" type="image/png" sizes="64x64">
     <link rel="apple-touch-icon" href="../apple-touch-icon-180.png">
     <link rel="stylesheet" href="../styles.css?v=20260928-trace-app-type">
-    <link rel="stylesheet" href="../home-1.5.css">
+    <link rel="stylesheet" href="../home-1.5.css?v=20261216-film">
   </head>
   <body>
     <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -45,18 +45,35 @@
         <main id="main-content">
           <section class="intro" aria-labelledby="page-title">
             <div class="trace-rail">
-              <h1 id="page-title" aria-label="Trace Audio Notes &amp; Insights"><span class="brand-lockup"><span class="brand-signature">Trace</span><span class="brand-descriptor"> Audio Notes &amp; Insights</span></span></h1>
-              <p class="tagline">Turn meeting audio into clear next steps.</p>
-              <p class="lede">Record on your iPhone, iPad, or Apple Watch, or import existing audio. Use your own Gemini API key to get a transcript with speaker labels, then tap to summarize decisions and action items.</p>
+              <a class="version" href="#features-title"><svg class="signal" viewBox="0 0 98 36" width="98" height="36" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M2 16v4"/><path d="M7 14v8"/><path d="M12 11v14"/><path d="M17 14v8"/><path d="M22 7v22"/><path d="M27 3v30"/><path d="M32 11v14"/><path d="M37 8v20"/><path d="M42 13v10"/><path d="M47 16v4"/><path d="M52 14v8"/><path d="M57 11v14"/><path d="M62 6v24"/><path d="M67 11v14"/><path d="M72 15v6"/><path d="M77 13v10"/><path d="M82 10v16"/><path d="M87 14v8"/><path d="M92 16v4"/><path d="M97 17v2"/></svg>What’s new in Trace 1.5 <span aria-hidden="true">↓</span></a>
+              <h1 id="page-title">Focus on the conversation. <span>Let Trace handle the notes.</span></h1>
+              <p class="lede">Import audio or record on iPhone, iPad, and Apple Watch. Use your own Gemini API key for a transcript with speaker labels and a summary of decisions and next steps.</p>
               <p class="store-row">
                 <a class="store-link" href="https://apps.apple.com/app/id6767938270">Download on the App Store</a>
-                <a class="release-link" href="#features-title">What’s new in 1.5 <span aria-hidden="true">↓</span></a>
+                <a class="film-link" href="#film"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="10"/><path fill="currentColor" stroke="none" d="M10 7.5v9l7-4.5z"/></svg>30-second tour</a>
               </p>
-              <p class="store-note">Try Trace free for 5 meetings, then unlock it with a one-time purchase. Only completed results count.</p>
+              <p class="store-note">Your first 5 completed meetings are free. Unlock Trace with a one-time purchase. <a href="#privacy-summary">Gemini API usage is separate</a></p>
             </div>
             <div class="product-shots">
               <img src="../assets/trace-1.5/en-US-02-edit.webp" width="660" height="1434" alt="Trim Recording with a split waveform, playback controls and silence trimming">
               <img src="../assets/trace-1.5/en-US-04-summary.webp" width="660" height="1434" alt="Product planning meeting summary with decisions, action items and risks">
+            </div>
+          </section>
+
+          <section class="promo-video" id="film" aria-labelledby="film-title">
+            <h2 id="film-title">From audio to action in 30 seconds</h2>
+            <video controls playsinline preload="none" poster="../assets/video/trace-launch-en-US-20261216-product.jpg" width="1920" height="1080" aria-labelledby="film-title" aria-describedby="promo-video-description">
+              <source src="../assets/video/trace-launch-en-US-20261216-web.mp4" type="video/mp4">
+              <p>Your browser cannot play this video. <a href="../assets/video/trace-launch-en-US-20261216-web.mp4">Download the MP4</a> instead.</p>
+            </video>
+            <div class="film-footer">
+              <details>
+                <summary>Read the video transcript</summary>
+                <p id="promo-video-description">Music and sound effects only. No narration. Every meeting has moments worth keeping. Bookmark a moment as you record and tap to replay it later. You can also record from your Apple Watch.</p>
+                <p>Split and preview a recording. Save your edits as a copy and keep the original. Use your own Gemini API key to see who said what. Switch to the summary for decisions and next steps. Select several meetings to export their reports, transcripts, and audio in one ZIP.</p>
+                <p>Focus on the conversation. Let Trace handle the notes. Your first 5 completed meetings are free. Unlock Trace with a one-time purchase. Gemini API usage is separate.</p>
+              </details>
+              <a class="store-link" href="https://apps.apple.com/app/id6767938270">Download on the App Store</a>
             </div>
           </section>
 
@@ -91,26 +108,17 @@
             <div class="watch-recording">
               <img loading="lazy" src="../assets/trace-1.5/en-US-watch.png" width="416" height="496" alt="Apple Watch recording controls for pause, stop, and bookmarks">
               <div>
-                <h3>Transfer audio while recording on Apple Watch</h3>
+                <h3>Record on your wrist, listen on your iPhone</h3>
                 <p>When connected to your iPhone, your watch can send long recordings in sections as you record. Tapping Trace on the watch face opens the app by default. To start recording with a single tap on the watch face, enable that option in Settings.</p>
                 <a href="./support/#apple-watch">How Watch recordings reach your iPhone</a>
               </div>
             </div>
           </section>
 
-          <section class="promo-video" aria-label="Promo video">
-            <h2>A 27-second tour of Trace</h2>
-            <video controls playsinline preload="auto" poster="../assets/video/trace-launch-en-US-20260928-product.jpg" width="1920" height="1080" aria-describedby="promo-video-description">
-              <source src="../assets/video/trace-launch-en-US-20260928-web.mp4" type="video/mp4">
-              <p>Your browser cannot play this video. <a href="../assets/video/trace-launch-en-US-20260928-web.mp4">Download the MP4</a> instead.</p>
-            </video>
-            <p id="promo-video-description" class="visually-hidden">A 27-second tour of Trace: record on Apple Watch, combine several audio files into one meeting, get decisions, risks and tasks, share reports, with your API key stored in iOS Keychain. The video has background music and no narration.</p>
-          </section>
-
-          <section aria-labelledby="privacy-summary">
+          <section class="terms" aria-labelledby="privacy-summary">
             <h2 id="privacy-summary">Your data and costs</h2>
-            <p>Your API key is stored only in iOS Keychain. Trace needs no account, does not track you, and has no built-in cloud sync. Selected audio and text are sent to Google Gemini only for transcription and analysis; see the <a href="./privacy/">Privacy Policy</a>.</p>
-            <p>Gemini API usage is not included in the purchase: it is free within Google's free tier and billed to your Google project only beyond it or once billing is enabled. See <a href="./models/#free-tier">free API key essentials</a>.</p>
+            <p>Trace requires no account, has no built-in cloud sync, and doesn’t track you. Trace stores your key only in iOS Keychain. Trace sends selected audio and text to Google Gemini for transcription and analysis. <a href="./privacy/">Read the privacy policy</a></p>
+            <p>Unlocking Trace does not cover Gemini API usage. Free allowances and rates depend on the model and your Google project. <a href="./models/#free-tier">Check free tiers and costs</a></p>
           </section>
 
           <h2 class="link-grid-title">Guides and support</h2>
@@ -123,10 +131,6 @@
               <strong>Models &amp; Costs</strong>
               <span>Learn about the Gemini models Trace uses, audio token estimates, and input / output costs for longer meetings.</span>
             </a>
-            <a class="link-card" href="./speaker-analysis/">
-              <strong>Speaker Analysis (earlier versions)</strong>
-              <span>Earlier versions of Trace improved speaker labels on device; current versions get speaker labels from the Gemini transcription.</span>
-            </a>
             <a class="link-card" href="./privacy/">
               <strong>Privacy Policy</strong>
               <span>Review how audio, transcripts, your Gemini API key, generated content, local storage, and tracking are handled.</span>
@@ -135,7 +139,16 @@
               <strong>Support</strong>
               <span>Find setup checks, guide links, and a short privacy summary before reporting an issue.</span>
             </a>
+            <a class="link-card" href="./speaker-analysis/">
+              <strong>Speaker Analysis (earlier versions)</strong>
+              <span>Earlier versions of Trace improved speaker labels on device; current versions get speaker labels from the Gemini transcription.</span>
+            </a>
           </section>
+
+          <div class="get-trace">
+            <strong>Try Trace at your next meeting.</strong>
+            <a class="store-link" href="https://apps.apple.com/app/id6767938270">Download on the App Store</a>
+          </div>
         </main>
         <footer class="site-footer">
           <span class="footer-brand brand-lockup"><span class="brand-signature">Trace</span><span class="brand-descriptor"> Audio Notes &amp; Insights</span></span>
